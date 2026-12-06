@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "p1",
+      "nombre": "Paquete 1 · Normativa y procedimientos del SAD",
+      "descripcion": "Orden andaluza del SAD de 2023, Reglamento municipal de Jerez, convenio colectivo de COMUJESA, Manual de bienvenida y Real Decreto-ley 17/2026. Cada respuesta indica su artículo o apartado.",
+      "fecha": "2026-12-07",
+      "archivo": "paquetes/p1.json"
+    },
+    {
       "id": "ex",
       "nombre": "Examen de coordinador/a",
       "descripcion": "Las preguntas del examen de las 5 plazas de coordinador/a de ayuda a domicilio, con las respuestas razonadas.",
