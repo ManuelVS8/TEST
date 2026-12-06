@@ -16,6 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
 <style>
 :root{
+  --sp-bg:#1E5B6E;
   --bg:#F4F6F8;--surface:#FFFFFF;--surface-2:#EDF0F3;--ink:#17202B;--ink-2:#5A6472;--ink-3:#7F8894;--line:#E0E4E9;
   --accent:#1E5B6E;--on-accent:#FFFFFF;--accent-soft:#E2EDF0;
   --ok:#2E7A56;--ok-soft:#E4F1EA;--ko:#B0443E;--ko-soft:#F7E5E3;--doubt:#9A600C;--doubt-soft:#F5ECDA;
@@ -23,6 +24,7 @@
   --q:19px;--r:14px;--ease:cubic-bezier(.2,.7,.2,1);
 }
 [data-theme="dark"]{
+  --sp-bg:#123842;
   --bg:#0F1318;--surface:#161B22;--surface-2:#1E252E;--ink:#E3E6EA;--ink-2:#A0A8B3;--ink-3:#7A838F;--line:#262D37;
   --accent:#7DB5C4;--on-accent:#0F1318;--accent-soft:#1A2D33;
   --ok:#6DC29A;--ok-soft:#15281E;--ko:#E08C85;--ko-soft:#2D1B1A;--doubt:#DDAE62;--doubt-soft:#2A2316;
@@ -30,6 +32,7 @@
 [data-size="large"]{--q:22px}
 [data-size="large"] body{font-size:16.5px}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
 html,body{height:100%}
 body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -262,7 +265,7 @@ nav button.on{color:var(--accent);font-weight:600}
 nav.hide{display:none}
 
 /* modal y toast */
-.modal{position:absolute;inset:0;background:rgba(10,14,18,.55);display:none;align-items:center;justify-content:center;padding:24px;z-index:20}
+.modal{position:absolute;inset:0;background:rgba(10,14,18,.55);display:none;align-items:center;justify-content:center;padding:24px;z-index:50}
 .modal.on{display:flex;animation:in .2s var(--ease)}
 .modal .box{background:var(--surface);border-radius:20px;padding:22px;width:100%;max-width:380px;max-height:88%;overflow:auto}
 .modal h3{font-size:17px;font-weight:600;margin-bottom:6px}
@@ -271,9 +274,28 @@ nav.hide{display:none}
 .modal .txt li+li{margin-top:6px}
 .modal .acts{display:flex;gap:10px}
 .modal .acts .btn{flex:1}
-.toast{position:absolute;left:50%;bottom:90px;transform:translate(-50%,12px);opacity:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;border-radius:12px;transition:.25s var(--ease);pointer-events:none;max-width:calc(100% - 40px);text-align:center;z-index:30}
+.toast{position:absolute;left:50%;bottom:90px;transform:translate(-50%,12px);opacity:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;border-radius:12px;transition:.25s var(--ease);pointer-events:none;max-width:calc(100% - 40px);text-align:center;z-index:60}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* splash */
+.splash{position:absolute;inset:0;z-index:40;background:var(--sp-bg);color:#fff;display:flex;flex-direction:column;padding:max(28px,env(safe-area-inset-top)) 28px max(28px,env(safe-area-inset-bottom));transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.splash.out{opacity:0;transform:scale(1.02);pointer-events:none}
+.splash .mark{width:64px;height:64px;margin-top:18vh}
+.splash .hi{font-size:15px;color:rgba(255,255,255,.72);margin-top:28px;letter-spacing:.01em}
+.splash .msg{font-family:var(--serif);font-size:32px;line-height:1.2;font-weight:500;margin-top:8px;font-variation-settings:'opsz' 48}
+.splash .sub{font-size:14px;color:rgba(255,255,255,.72);margin-top:14px;min-height:1.5em}
+.splash .acts{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.splash .btn.go{background:#fff;color:#16404D}
+.splash .btn.inst{background:rgba(255,255,255,.12);color:#fff}
+.splash .foot{text-align:center;font-size:12px;color:rgba(255,255,255,.5);margin-top:16px}
+.splash .fade{opacity:0;transform:translateY(8px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.splash .fade.on{opacity:1;transform:none}
+.splash .mark circle.arc{stroke-dasharray:151;stroke-dashoffset:151;transition:stroke-dashoffset 1.1s var(--ease) .15s}
+.splash .mark.on circle.arc{stroke-dashoffset:38}
+.splash .mark path{stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .5s var(--ease) .9s}
+.splash .mark.on path{stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){.splash,.splash .fade,.splash .mark circle.arc,.splash .mark path{transition:none}}
+@media (min-width:600px){.splash .msg{font-size:38px}}
 /* diagnóstico */
 .diag-row{display:flex;justify-content:space-between;gap:12px;padding:11px 18px;font-size:13px}
 .diag-row+.diag-row{border-top:1px solid var(--line)}
@@ -291,6 +313,17 @@ nav.hide{display:none}
     <button data-tab="tarjetas"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="15" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Tarjetas</button>
     <button data-tab="progreso"><svg class="i" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progreso</button>
   </nav>
+  <div class="splash" id="splash" hidden>
+    <svg class="mark" id="spMark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="5"/><circle class="arc" cx="32" cy="32" r="24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" transform="rotate(-90 32 32)"/><path d="M22 33l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <p class="hi fade" id="spHi"></p>
+    <h1 class="msg fade" id="spMsg"></h1>
+    <p class="sub fade" id="spSub"></p>
+    <div class="acts fade" id="spActs">
+      <button class="btn go full" id="spGo">Empezar</button>
+      <button class="btn inst full" id="spInst" hidden>Instalar la app</button>
+      <p class="foot">Test SAD · Coordinación de Ayuda a Domicilio</p>
+    </div>
+  </div>
   <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box" id="mbox"></div></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <input type="file" id="bkFile" accept=".json,application/json" hidden>
@@ -550,7 +583,6 @@ V.inicio=()=>{
   const anyActivity=Object.keys(QS).length>0;
   const lb=LS.get('lastBackup',0),dd=lb?Math.floor((Date.now()-lb)/DAY):99;
   if(anyActivity&&dd>=14)banners.push(`<div class="banner"><div class="grow"><p class="t">Guarda una copia de tu progreso</p><p class="s">Si borras los datos del navegador o cambias de móvil, lo perderías.</p></div><button class="btn sec sm" data-act="backup">Guardar</button></div>`);
-  if(deferredPrompt&&!isStandalone()&&!LS.get('noInstall',false))banners.push(`<div class="banner"><div class="grow"><p class="t">Instala la app</p><p class="s">Para abrirla como una app más y usarla sin conexión.</p></div><button class="btn sec sm" data-act="install">Instalar</button><button class="icon-btn" data-act="noInstall" aria-label="Ocultar">${IC.x}</button></div>`);
   // semana
   const dn=['L','M','X','J','V','S','D'];const wd=(new Date().getDay()+6)%7;const t0=today();
   const week=dn.map((x,i)=>{const t=t0+(i-wd)*DAY;const k=dkey(t);const done=!!(LOG[k]||CLOG[k]);return `<div class="day ${done?'done':''} ${i===wd?'today':''}"><i></i>${x}</div>`}).join('');
@@ -1046,13 +1078,13 @@ A.saveImp=()=>{
 
 /* ---------- ajustes ---------- */
 let deferredPrompt=null;
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;if(cur==='inicio')render('inicio',null,false)});
-addEventListener('appinstalled',()=>{deferredPrompt=null;toast('App instalada')});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;spInstall()});
+addEventListener('appinstalled',()=>{deferredPrompt=null;spInstall();toast('App instalada')});
 const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 A.install=async()=>{
   if(isStandalone()){toast('Ya la estás usando como app');return}
-  if(deferredPrompt){deferredPrompt.prompt();try{await deferredPrompt.userChoice}catch(e){}deferredPrompt=null;if(cur==='inicio')render('inicio',null,false);return}
+  if(deferredPrompt){deferredPrompt.prompt();try{await deferredPrompt.userChoice}catch(e){}deferredPrompt=null;spInstall();return}
   if(isIOS){ask('Instalar en iPhone o iPad','<ol><li>Abre esta página en Safari.</li><li>Pulsa el botón Compartir (el cuadrado con la flecha).</li><li>Elige «Añadir a pantalla de inicio».</li></ol>','Entendido',null,{html:true,noCancel:true});return}
   ask('Instalar la app','Abre el menú de Chrome (los tres puntos) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». Si no aparece, puede que ya esté instalada.','Entendido',null,{noCancel:true});
 };
@@ -1176,12 +1208,56 @@ addEventListener('keydown',e=>{
   }
 });
 
+/* ============ splash ============ */
+function spInstall(){const b=$('#spInst');if(b)b.hidden=isStandalone()||!(deferredPrompt||isIOS)}
+function spMessages(){
+  const n=cfg.name?', '+cfg.name:'';const hr=new Date().getHours();
+  const due=dueQ().length+dueCards().length, st=racha(), seen=Object.keys(QS).length;
+  const exam=cfg.exam?Math.ceil((new Date(cfg.exam+'T00:00:00').getTime()-today())/DAY):null;
+  const M=[
+    ['¿Repasamos un poco?',''],
+    ['Cinco minutos también cuentan.','Un repaso rápido y listo.'],
+    ['Pregunta a pregunta se llega lejos.',''],
+    ['Hoy es buen día para sumar aciertos.',''],
+    ['Lo que repasas hoy, lo recuerdas mañana.',''],
+    ['¿Un test corto para empezar?','Diez preguntas, unos cuatro minutos.'],
+    ['Paso a paso, tema a tema.',''],
+    ['La constancia hace la plaza.','']
+  ];
+  if(hr>=6&&hr<12)M.push(['Un café y diez preguntas. ¿Te animas?','']);
+  if(hr>=21||hr<6)M.push(['Un repaso cortito antes de dormir.','Y después, a descansar.']);
+  if(hr>=14&&hr<17)M.push(['Un ratito después de comer.','Unas preguntas y sigues con tu tarde.']);
+  if(!seen)M.splice(0,M.length,['¿Empezamos?','Tienes '+DB.qList.length.toLocaleString('es-ES')+' preguntas preparadas para ti.'],['Bienvenida a tu app de estudio.','Todo listo para el primer test.']);
+  if(due)M.push([due===1?'Tienes 1 repaso esperándote.':'Tienes '+due+' repasos esperándote.','Los fallos y dudas de días anteriores.']);
+  if(st>1)M.push(['Llevas '+st+' días seguidos.','Hoy también cuenta.']);
+  if(exam!==null&&exam>0&&exam<=120)M.push([exam===1?'Mañana es el examen.':'Quedan '+exam+' días.',exam===1?'Repasa lo justo y descansa.':'Vamos a por ello.']);
+  let i=Math.floor(Math.random()*M.length);const last=LS.get('spLast','');if(M.length>1&&M[i][0]===last)i=(i+1)%M.length;
+  LS.set('spLast',M[i][0]);return M[i];
+}
+function showSplash(){
+  const sp=$('#splash');sp.hidden=false;
+  document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--sp-bg').trim()||'#1E5B6E';
+  $('#spHi').textContent=greeting()+'.';
+  spInstall();
+  requestAnimationFrame(()=>{$('#spMark').classList.add('on');$('#spHi').classList.add('on')});
+}
+function fillSplash(){
+  const [m,s]=spMessages();$('#spMsg').textContent=m;$('#spSub').textContent=s;
+  setTimeout(()=>{$('#spMsg').classList.add('on');$('#spSub').classList.add('on')},250);
+  setTimeout(()=>$('#spActs').classList.add('on'),550);
+}
+function hideSplash(){const sp=$('#splash');sp.classList.add('out');applyTheme();setTimeout(()=>{sp.hidden=true},460)}
+$('#spGo').addEventListener('click',hideSplash);
+$('#spInst').addEventListener('click',()=>A.install());
+
 /* ============ arranque ============ */
 (async function boot(){
   const diag=/[?&]diag\b/.test(location.search);
   history.replaceState({s:diag?'diag':'inicio',p:null,d:0},'');
+  if(!diag)showSplash();
   await loadPacks();
   render(diag?'diag':'inicio');
+  if(!diag)fillSplash();
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 </script>
