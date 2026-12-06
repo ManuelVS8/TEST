@@ -1,0 +1,11 @@
+{
+  "paquetes": [
+    {
+      "id": "ex",
+      "nombre": "Examen de coordinador/a",
+      "descripcion": "Las preguntas del examen de las 5 plazas de coordinador/a de ayuda a domicilio, con las respuestas razonadas.",
+      "fecha": "2026-12-07",
+      "archivo": "paquetes/examen.json"
+    }
+  ]
+}

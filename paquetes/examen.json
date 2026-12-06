@@ -1,0 +1,2146 @@
+{
+"id": "ex",
+"temas": [
+{
+"id": "exA",
+"nombre": "Constitución, Estatuto y Administración",
+"corto": "Constitución y Administración"
+},
+{
+"id": "exB",
+"nombre": "COMUJESA y prevención de riesgos",
+"corto": "COMUJESA y PRL"
+},
+{
+"id": "exC",
+"nombre": "Servicios sociales y dependencia",
+"corto": "Servicios sociales"
+},
+{
+"id": "exD",
+"nombre": "Servicio de Ayuda a Domicilio",
+"corto": "Ayuda a Domicilio"
+},
+{
+"id": "exE",
+"nombre": "Personas mayores, familia y prestaciones",
+"corto": "Mayores y familia"
+},
+{
+"id": "exF",
+"nombre": "Igualdad, violencia de género y discapacidad",
+"corto": "Igualdad y discapacidad"
+},
+{
+"id": "exG",
+"nombre": "Psicotécnicos",
+"corto": "Psicotécnicos"
+}
+],
+"preguntas": [
+{
+"id": "ex-001",
+"t": "exA",
+"q": "Las resoluciones administrativas que vulneren lo establecido en una disposición reglamentaria son:",
+"o": [
+"Nulas",
+"Anulables",
+"Válidas"
+],
+"c": 0,
+"e": "Las resoluciones administrativas que vulneran una disposición reglamentaria son nulas, aunque las dicte un órgano de igual o superior jerarquía.",
+"f": "Ley 40/2015, art. 37.2",
+"v": 0
+},
+{
+"id": "ex-002",
+"t": "exA",
+"q": "Los actos de las Administraciones Públicas sujetos al Derecho Administrativo, se presumirán válidos y producirán efectos desde:",
+"o": [
+"El día siguiente a la fecha en que se dicten.",
+"Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+"En la fecha en que se dicten, en cualquier caso."
+],
+"c": 1,
+"e": "Los actos se presumen válidos y producen efectos desde la fecha en que se dictan, salvo que en ellos se disponga otra cosa.",
+"f": "Ley 39/2015, art. 39.1",
+"v": 0
+},
+{
+"id": "ex-003",
+"t": "exA",
+"q": "Respecto a la iniciativa legislativa:",
+"o": [
+"el Gobierno de la Nación ejercerá la iniciativa legislativa mediante la elaboración y aprobación de los anteproyectos de Ley y la ulterior remisión de los proyectos de ley a las Cortes Generales.",
+"las Cortes Generales ejercerán la iniciativa legislativa mediante la elaboración de los anteproyectos de Ley y la ulterior remisión de los proyectos de ley al Gobierno de la Nación para su aprobación.",
+"el Gobierno de la Nación ejercerá la iniciativa legislativa mediante la elaboración de los anteproyectos de Ley y la ulterior remisión de los proyectos de ley a las Cortes Generales para su aprobación."
+],
+"c": 0,
+"e": "El Gobierno elabora y aprueba los anteproyectos y remite los proyectos de ley a las Cortes Generales.",
+"f": "Ley 50/1997, del Gobierno; CE, arts. 87 y 88",
+"v": 0
+},
+{
+"id": "ex-004",
+"t": "exA",
+"q": "De acuerdo con la Ley 12/2007, de 26 de noviembre, para la Promoción de la Igualdad de Género en Andalucía, la defensa y asistencia a las mujeres ante situaciones de discriminación por razón de sexo, y la promoción del cumplimiento del principio de igualdad de trato de hombres y mujeres en la Comunidad Autónoma de Andalucía corresponde a:",
+"o": [
+"Observatorio Andaluz de la Igualdad de Género",
+"Instituto Andaluz de la Mujer.",
+"Consejería de Igualdad, Políticas Sociales y Conciliación de la Junta de Andalucía."
+],
+"c": 1,
+"e": "El Instituto Andaluz de la Mujer tiene encomendada la defensa y asistencia de las mujeres ante situaciones de discriminación por razón de sexo.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía",
+"v": 0
+},
+{
+"id": "ex-005",
+"t": "exA",
+"q": "La delegación legislativa de los Cortes Generales en el Gobierno se otorgará mediante una ley de bases cuando su objeto sea:",
+"o": [
+"La formulación de un texto único.",
+"La armonización de textos legales que han de ser refundidos.",
+"La formación de textos articulados."
+],
+"c": 2,
+"e": "La delegación mediante ley de bases es para formar textos articulados; para refundir textos se usa una ley ordinaria.",
+"f": "Constitución Española, art. 82.2",
+"v": 0
+},
+{
+"id": "ex-006",
+"t": "exA",
+"q": "¿Cuántos miembros componen el Tribunal Constitucional?",
+"o": [
+"12 miembros nombrados por el Rey.",
+"12 miembros nombrados por el Rey más su presidente.",
+"12 miembros incluyendo el presidente que lo es a su vez del Tribunal Supremo."
+],
+"c": 0,
+"e": "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey.",
+"f": "Constitución Española, art. 159.1",
+"v": 0
+},
+{
+"id": "ex-007",
+"t": "exA",
+"q": "El referéndum previsto en el artículo 167 de la Constitución (reforma constitucional ordinaria)…",
+"o": [
+"Debe celebrarse en todo caso",
+"Podría celebrarse si lo solicitan una décima parte de los miembros de cualquiera de las Cámaras",
+"Podría celebrarse si lo solicitan una décima parte de los miembros de ambas Cámaras."
+],
+"c": 1,
+"e": "En la reforma ordinaria, el referéndum solo se celebra si lo solicita una décima parte de los miembros de cualquiera de las Cámaras en los 15 días siguientes a su aprobación.",
+"f": "Constitución Española, art. 167.3",
+"v": 0
+},
+{
+"id": "ex-008",
+"t": "exA",
+"q": "¿A quién corresponde el ejercicio de la potestad reglamentaria en el ámbito de la Comunidad Autónoma Andaluza?",
+"o": [
+"Al Consejo de Gobierno y a cada uno de sus miembros.",
+"Al presidente de la Comunidad Autónoma.",
+"Ninguno de los anteriores ejerce dicha potestad."
+],
+"c": 0,
+"e": "La potestad reglamentaria corresponde al Consejo de Gobierno y a sus miembros, las personas titulares de las Consejerías.",
+"f": "Estatuto de Autonomía de Andalucía, art. 112; Ley 6/2006 del Gobierno de Andalucía",
+"v": 0
+},
+{
+"id": "ex-009",
+"t": "exA",
+"q": "¿Cuál es el órgano colegiado de participación ciudadana en la formulación de la política sanitaria y en el control de su ejecución, asesorando en esta materia a la Consejería de Salud en el ejercicio de las funciones de fomento y desarrollo de la participación ciudadana?",
+"o": [
+"El Consejo Andaluz de Salud.",
+"La Comisión Andaluza de Salud.",
+"El Consejo Andaluz de Participación y Asesoramiento de la Salud."
+],
+"c": 0,
+"e": "El Consejo Andaluz de Salud es el órgano colegiado de participación ciudadana en la política sanitaria.",
+"f": "Ley 2/1998 de Salud de Andalucía",
+"v": 0
+},
+{
+"id": "ex-010",
+"t": "exA",
+"q": "¿Cuál es el órgano que ejerce la Dirección Política de la Comunidad Autónoma Andaluza dirigiendo la administración y desarrollando las funciones ejecutivas y administrativas de la Junta de Andalucía?",
+"o": [
+"El Consejo de Gobierno.",
+"El presidente de la Junta de Andalucía.",
+"El Parlamento Andaluz."
+],
+"c": 0,
+"e": "El Consejo de Gobierno dirige la política de la Comunidad y ejerce las funciones ejecutivas y administrativas de la Junta.",
+"f": "Estatuto de Autonomía de Andalucía, art. 119",
+"v": 0
+},
+{
+"id": "ex-011",
+"t": "exA",
+"q": "Atendiendo al Estatuto de Autonomía de Andalucía, en su artículo 1, se establece que los poderes de la Comunidad Autónoma de Andalucía emanan de:",
+"o": [
+"El propio Estatuto de Autonomía y la Constitución.",
+"De la Declaración Universal de los Derechos Humanos.",
+"De la Constitución y del pueblo Andaluz."
+],
+"c": 2,
+"e": "Los poderes de la Comunidad Autónoma emanan de la Constitución y del pueblo andaluz.",
+"f": "Estatuto de Autonomía de Andalucía, art. 1",
+"v": 0
+},
+{
+"id": "ex-012",
+"t": "exA",
+"q": "Corresponde al Parlamento de Andalucía:",
+"o": [
+"La dirección política de la Comunidad Autónoma.",
+"El ejercicio de la potestad reglamentaria.",
+"El ejercicio de la potestad legislativa propia de la Comunidad Autónoma."
+],
+"c": 2,
+"e": "Al Parlamento le corresponde la potestad legislativa; la dirección política y la potestad reglamentaria son del Consejo de Gobierno.",
+"f": "Estatuto de Autonomía de Andalucía, art. 106",
+"v": 0
+},
+{
+"id": "ex-013",
+"t": "exA",
+"q": "¿De qué órgano depende el Defensor del Pueblo Andaluz?",
+"o": [
+"De la Consejería de la Presidencia.",
+"Es un órgano independiente.",
+"Del Parlamento Andaluz."
+],
+"c": 2,
+"e": "El Defensor del Pueblo Andaluz es comisionado del Parlamento de Andalucía.",
+"f": "Estatuto de Autonomía de Andalucía, art. 128",
+"v": 0
+},
+{
+"id": "ex-014",
+"t": "exA",
+"q": "¿Como deben regularse las dudas relacionadas con la abdicación?",
+"o": [
+"Por Ley Ordinaria.",
+"Por Ley Orgánica.",
+"Por Real Decreto."
+],
+"c": 1,
+"e": "Abdicaciones, renuncias y cualquier duda de hecho o de derecho en el orden de sucesión se resuelven por ley orgánica.",
+"f": "Constitución Española, art. 57.5",
+"v": 0
+},
+{
+"id": "ex-016",
+"t": "exA",
+"q": "Respecto a los actos del Rey, ¿cuál de las siguientes alternativas es correcta?",
+"o": [
+"El Rey es responsable de sus propios actos.",
+"Los refrenda el presidente del Gobierno.",
+"Los refrenda el presidente del Gobierno, y, en su caso, los ministros Correspondientes."
+],
+"c": 2,
+"e": "Los actos del Rey los refrenda el Presidente del Gobierno y, en su caso, los Ministros competentes; sin refrendo no son válidos.",
+"f": "Constitución Española, art. 64.1",
+"v": 0
+},
+{
+"id": "ex-017",
+"t": "exB",
+"q": "Los órganos que forman parte de la sociedad de COMUJESA son:",
+"o": [
+"El Consejo Local, la Gerencia y la Junta de Gobierno Local.",
+"La Junta de Gobierno Local.",
+"El Consejo de Administración, la Junta General y la Gerencia."
+],
+"c": 2,
+"e": "Como sociedad anónima municipal, sus órganos son la Junta General, el Consejo de Administración y la Gerencia.",
+"f": "Estatutos de COMUJESA (no incluidos en tu material)",
+"v": 0
+},
+{
+"id": "ex-018",
+"t": "exB",
+"q": "No es función del Gerente:",
+"o": [
+"Aprobar la plantilla de personal y establecer los criterios que han de regir la política de personal de la empresa.",
+"Autorizar toda clase de contratos, adquisiciones y suministros de cuantía inferior al 2% de los recursos presupuestarios.",
+"Ordenar pagos con la firma mancomunada del presidente."
+],
+"c": 0,
+"e": "Aprobar la plantilla y fijar la política de personal corresponde al Consejo de Administración, no a la Gerencia.",
+"f": "Estatutos de COMUJESA (no incluidos en tu material)",
+"v": 0
+},
+{
+"id": "ex-019",
+"t": "exA",
+"q": "De conformidad con la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, no es una de las atribuciones del/el alcalde/alcaldesa:",
+"o": [
+"Dictar bandos.",
+"La aprobación del Reglamento Orgánico y de las ordenanzas.",
+"La aprobación de los proyectos de ordenanzas y de los reglamentos, incluidos los orgánicos, con excepción de las normas reguladoras del Pleno y sus comisiones."
+],
+"c": 1,
+"e": "La aprobación del Reglamento Orgánico y de las ordenanzas es competencia del Pleno; dictar bandos sí es del Alcalde.",
+"f": "Ley 7/1985, arts. 21 y 22",
+"v": 0
+},
+{
+"id": "ex-020",
+"t": "exA",
+"q": "En cuanto a la protección de datos de las personas fallecidas, señale la respuesta correcta:",
+"o": [
+"Las personas vinculadas al fallecido por razones familiares o, de hecho, así como sus herederos podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de aquella y, en su caso, su rectificación o supresión.",
+"Las personas vinculadas al fallecido por razones familiares o, de hecho, así como sus herederos podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de aquella y, en su caso, su rectificación o supresión, salvo cuando la persona fallecida lo hubiese prohibido expresamente o así lo establezca una ley.",
+"En caso de fallecimiento de menores, estas facultades sólo podrán ejercerse por sus representantes legales."
+],
+"c": 1,
+"e": "Las personas vinculadas y herederos pueden pedir acceso, rectificación o supresión, salvo que la persona fallecida lo prohibiera expresamente o lo establezca una ley.",
+"f": "Ley Orgánica 3/2018, art. 3",
+"v": 0
+},
+{
+"id": "ex-021",
+"t": "exA",
+"q": "Respecto al tratamiento de datos de naturaleza penal, señale la respuesta correcta:",
+"o": [
+"El tratamiento de datos personales relativos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas, para fines distintos de los de prevención, investigación, detección o enjuiciamiento de infracciones penales o de ejecución de sanciones penales, solo podrá llevarse a cabo cuando se encuentre amparado en una norma de Derecho de la Unión, en esta ley orgánica o en otras normas de rango legal.",
+"El tratamiento de datos personales relativos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas, para fines distintos de los de prevención, investigación, detección o enjuiciamiento de infracciones penales o de ejecución de sanciones penales, solo podrá llevarse a cabo por abogados y procuradores y tengan por objeto recoger la información facilitada por sus clientes para el ejercicio de sus funciones.",
+"El tratamiento de datos personales relativos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas, para fines distintos de los de prevención, investigación, detección o enjuiciamiento de infracciones penales o de ejecución de sanciones penales, solo podrá llevarse a cabo cuando lo persona afectada preste consentimiento por escrito."
+],
+"c": 0,
+"e": "Para otros fines, el tratamiento de datos penales solo cabe si lo ampara una norma de la Unión, la propia ley orgánica u otra norma con rango de ley.",
+"f": "Ley Orgánica 3/2018, art. 10.1",
+"v": 0
+},
+{
+"id": "ex-022",
+"t": "exC",
+"q": "De acuerdo a la Resolución de 15 de enero de 2018, de la Secretaría de Estado de Servicios Sociales e Igualdad, por la que se publica el Acuerdo del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, sobre determinación del contenido del servicio de teleasistencia básica y avanzada:",
+"o": [
+"El servicio de teleasistencia avanzada solo podrá asignarse como prestación única a personas que tengan reconocido un grado III de dependencia severa.",
+"El servicio de teleasistencia avanzada solo podrá asignarse como prestación única a personas que tengan reconocido un grado I de dependencia moderada.",
+"El servicio de teleasistencia avanzada podrá asignarse como prestación única independientemente del grado de dependencia que la persona tenga reconocido."
+],
+"c": 1,
+"e": "La teleasistencia avanzada solo puede asignarse como prestación única a personas con Grado I; en grados superiores va unida a otros servicios.",
+"f": "Resolución de 15 de enero de 2018 (teleasistencia básica y avanzada)",
+"v": 0
+},
+{
+"id": "ex-023",
+"t": "exA",
+"q": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno establece como principios técnicos del Portal de la Transparencia:",
+"o": [
+"concreción, facilidad y flexibilidad.",
+"accesibilidad, concreción, multioperabilidad.",
+"accesibilidad, interoperabilidad, y reutilización."
+],
+"c": 2,
+"e": "El Portal de la Transparencia se rige por los principios de accesibilidad, interoperabilidad y reutilización.",
+"f": "Ley 19/2013, art. 11",
+"v": 0
+},
+{
+"id": "ex-024",
+"t": "exA",
+"q": "El derecho de acceso a la información pública:",
+"o": [
+"No podrá ser limitado, salvo en los supuestos de estado de alarma.",
+"Podrá ser limitado si así lo establece una Ley Orgánica.",
+"Podrá ser limitado si supone un perjuicio para la política económica y monetaria."
+],
+"c": 2,
+"e": "El acceso puede limitarse si supone un perjuicio para, entre otros, la política económica y monetaria.",
+"f": "Ley 19/2013, art. 14.1",
+"v": 0
+},
+{
+"id": "ex-025",
+"t": "exD",
+"q": "De acuerdo al Reglamento Municipal del servicio de ayuda a domicilio, el Ayuntamiento podrá realizar un seguimiento y control:",
+"o": [
+"De las personas usuarias que sean a su vez beneficiarias de algún programa de Servicios Sociales Especializados.",
+"De todas las personas usuarias, así como de la prestación del servicio.",
+"Únicamente de los expedientes que se encuentren en lista de reserva."
+],
+"c": 1,
+"e": "El Ayuntamiento hace seguimiento y control tanto de las personas usuarias como de la prestación del servicio.",
+"f": "Reglamento municipal del SAD, art. 24",
+"v": 1
+},
+{
+"id": "ex-026",
+"t": "exD",
+"q": "Son motivos de interrupción en la prestación del Servicio, con propuesta de extinción los siguientes:",
+"o": [
+"La concurrencia de circunstancias de carácter grave que imposibiliten la adecuada prestación del Servicio o desvirtúen su finalidad.",
+"La finalización del período de tiempo por el que el Servicio fuere concedido, en cualquier caso.",
+"Ambas respuestas son correctas."
+],
+"c": 0,
+"e": "La finalización del periodo concedido solo es motivo de extinción si no hay informe técnico favorable a la prórroga, no «en cualquier caso».",
+"f": "Reglamento municipal del SAD (interrupción y extinción)",
+"v": 1
+},
+{
+"id": "ex-027",
+"t": "exB",
+"q": "Para los trabajadores expuestos a Agentes biológicos (como virus hepatitis B, virus hepatitis C, Tuberculosis, VIH, ...), se garantizará una vigilancia adecuada y específica de la salud de los trabajadores:",
+"o": [
+"Cuando sea necesario por haberse detectado en algún trabajador, con exposición similar, una infección o enfermedad que pueda deberse a la exposición a agentes biológicos.",
+"Antes de la exposición, a intervalos regulares en lo sucesivo (con la periodicidad que los conocimientos médicos aconsejen) y cuando sea necesario por haberse detectado en algún trabajador, con exposición similar, una infección o enfermedad que pueda deberse a la exposición a agentes biológicos.",
+"No es obligatorio la vigilancia de la salud de los trabajadores expuestos a Agentes biológicos."
+],
+"c": 1,
+"e": "La vigilancia de la salud se garantiza antes de la exposición, a intervalos regulares y cuando se detecte una infección en un trabajador con exposición similar.",
+"f": "Real Decreto 664/1997, art. 8",
+"v": 0
+},
+{
+"id": "ex-028",
+"t": "exB",
+"q": "Dentro de las obligaciones de los trabajadores en materia de prevención de riesgos se incluye:",
+"o": [
+"Velar, según sus posibilidades y mediante el cumplimiento de las medidas de prevención que en cada caso sean adoptadas, por su propia seguridad y salud en el trabajo y por la de aquellas otras personas a las que pueda afectar su actividad profesional.",
+"Informar de inmediato a su superior jerárquico directo o, en su caso, al servicio de prevención, acerca de cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los trabajadores.",
+"Ambas respuestas anteriores son correctas."
+],
+"c": 2,
+"e": "Velar por la propia seguridad y la de los demás e informar de inmediato de los riesgos son obligaciones de los trabajadores.",
+"f": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 29",
+"v": 0
+},
+{
+"id": "ex-029",
+"t": "exB",
+"q": "En relación a los reconocimientos médicos laborales de los trabajadores:",
+"o": [
+"La Empresa garantizará a los trabajadores a su servicio la vigilancia periódica de su estado de salud en función de los riesgos inherentes al trabajo.",
+"Es voluntario para la Empresa ofrecer a los trabajadores la vigilancia periódica de su estado de salud.",
+"La Empresa ofrecerá a los trabajadores, al menos cada 5 años, la vigilancia periódica de su estado de salud en función de los riesgos inherentes al trabajo."
+],
+"c": 0,
+"e": "El empresario garantiza la vigilancia periódica de la salud en función de los riesgos del trabajo.",
+"f": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 22",
+"v": 0
+},
+{
+"id": "ex-030",
+"t": "exF",
+"q": "Indica la definición de discriminación indirecta:",
+"o": [
+"Es la situación en que se encuentra una persona o grupo en que se integra que sea, haya sido o pudiera ser tratada de manera menos favorable que otras en situación análoga o comparable por razón de nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, estado serológico y/o predisposición genética a sufrir patologías y trastornos, lengua, situación socioeconómica, o cualquier otra condición o circunstancia personal o social.",
+"Es cuando una disposición, criterio o práctica aparentemente neutros ocasiona o puede ocasionar a una o varias personas una desventaja particular con respecto a otras por razón de nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, estado serológico y/o predisposición genética a sufrir patologías y trastornos, lengua, situación socioeconómica, o cualquier otra condición o circunstancia personal o social.",
+"Ninguna es correcta."
+],
+"c": 1,
+"e": "La discriminación indirecta nace de una disposición, criterio o práctica aparentemente neutra que causa una desventaja particular.",
+"f": "Ley 15/2022 integral para la igualdad de trato, art. 6",
+"v": 0
+},
+{
+"id": "ex-031",
+"t": "exC",
+"q": "El Sistema Público de Servicios Sociales de Andalucía se articula funcionalmente en una red de prestaciones, servicios y recursos, estructurada en dos niveles de atención coordinados y complementarios entre sí, ¿Cuáles son los dos niveles de atención?",
+"o": [
+"Nivel primario de servicios sociales donde se ubican los servicios sociales comunitarios, que se prestan a la población desde los centros de servicios sociales comunitarios y mediante los equipos profesionales de los mismos.",
+"Nivel especializado de servicios sociales donde se ubican los servicios sociales especializados, que integran todos aquellos centros y servicios sociales que sobre la base de criterios de mayor complejidad requieren una especialización técnica concreta o una disposición de recursos determinada.",
+"a y b son correctas."
+],
+"c": 2,
+"e": "El Sistema Público de Servicios Sociales de Andalucía tiene dos niveles: primario (comunitarios) y especializado.",
+"f": "Ley 9/2016 de Servicios Sociales de Andalucía, art. 27",
+"v": 0
+},
+{
+"id": "ex-032",
+"t": "exC",
+"q": "¿Cuál de estas actuaciones no son funciones de los Servicios Sociales Comunitarios?",
+"o": [
+"La información, valoración, orientación y asesoramiento a la población sobre las prestaciones y servicios del Sistema Público de Servicios Sociales y de otros posibles recursos de otros sistemas de protección social en Andalucía.",
+"La valoración, diagnóstico e intervención ante situaciones que requieren una alta especialización técnica e interdisciplinar.",
+"La atención a situaciones de urgencia o emergencia social."
+],
+"c": 1,
+"e": "La intervención que exige alta especialización técnica e interdisciplinar corresponde a los servicios sociales especializados.",
+"f": "Ley 9/2016 de Servicios Sociales de Andalucía",
+"v": 0
+},
+{
+"id": "ex-033",
+"t": "exC",
+"q": "La Zona Básica de Servicios Sociales se organiza...",
+"o": [
+"…sobre una población mínima de veinte mil habitantes, tomando como base el municipio. En proporción a dicho número de población, se establecerán zonas básicas de servicios sociales en municipios de más de veinte mil habitantes y, excepcionalmente, en municipios de menos de veinte mil.",
+"…sobre una población mínima de quince mil habitantes, tomando como base el municipio. En proporción a dicho número de población, se establecerán zonas básicas de servicios sociales en municipios de más de quince mil habitantes y, excepcionalmente, en municipios de menos de veinte mil.",
+"…sobre una población mínima de treinta mil habitantes, tomando como base el municipio. En proporción a dicho número de población, se establecerán zonas básicas de servicios sociales en municipios de más de veinte mil habitantes y, excepcionalmente, en municipios de menos de treinta mil."
+],
+"c": 0,
+"e": "La zona básica se organiza sobre una población mínima de 20.000 habitantes, tomando como base el municipio.",
+"f": "Ley 9/2016 de Servicios Sociales de Andalucía",
+"v": 0
+},
+{
+"id": "ex-034",
+"t": "exC",
+"q": "Define informe social:",
+"o": [
+"Es un documento breve y básico inicial, donde se registran los datos imprescindibles del/la usuario/a (nº. de ficha, fecha de inicio del caso, apertura del expediente, zona asignada, apellidos, nombre, DNI-NIE, nacionalidad, fecha y lugar de nacimiento, dirección, teléfono y los datos básicos de la familia y la demanda).",
+"Dictamen técnico que sirve de instrumento documental que elabora y firma con carácter exclusivo el trabajador social. Su contenido se deriva del estudio realizado a través de la observación y la entrevista, donde queda reflejada la situación objeto de la problemática, valoración, dictamen técnico y propuesta de intervención.",
+"Es una técnica gráfica que recoge información del medio social que rodea al núcleo de convivencia, pudiéndose considerar como un resumen esquemático de los apoyos sociales que tiene la familia."
+],
+"c": 1,
+"e": "El informe social es un dictamen técnico que elabora y firma en exclusiva el trabajador o trabajadora social.",
+"f": "Técnicas de trabajo social",
+"v": 0
+},
+{
+"id": "ex-035",
+"t": "exC",
+"q": "Señala la respuesta correcta de la siguiente definición: “Es una variante de la entrevista, que permite al profesional completar la valoración del caso social utilizando la información obtenida en el contexto natural de la persona usuaria, o en el lugar de residencia habitual. La información obtenida utilizando esta técnica permite verificar la situación real del caso, ya que los datos facilitados en las entrevistas de despachos, pueden diferir de los recogidos en el domicilio”.",
+"o": [
+"Observación",
+"Entrevista",
+"Visita domiciliaria"
+],
+"c": 2,
+"e": "La visita domiciliaria es una variante de la entrevista que se realiza en el entorno natural de la persona usuaria.",
+"f": "Técnicas de trabajo social",
+"v": 0
+},
+{
+"id": "ex-036",
+"t": "exC",
+"q": "Señala la respuesta correcta referente a los enormes retos a los que se enfrenta la atención sociosanitaria:",
+"o": [
+"El reto tecnológico. Ante la creciente demanda de atención domiciliaria, los pacientes plantean problemas a la hora de atender a las personas mayores en sus domicilios a través del teléfono de casa, impidiéndole hacer un seguimiento más exhaustivo por los profesionales sanitarios ya que no pueden monitorizar la evolución del paciente.",
+"El reto demográfico. Con una población cada vez más envejecida, es inevitable que el número de personas con necesidades de atención crezca exponencialmente. En el futuro será necesaria una infraestructura que sea capaz de atender a todos por igual.",
+"El reto de la escasez de recursos. Debido a la demanda cada vez más amplia de atención sanitaria en el domicilio, nos encontramos con escasez de recursos personales y materiales para poder atender a todas las personas mayores."
+],
+"c": 1,
+"e": "El envejecimiento de la población hace crecer la demanda de atención: es el reto demográfico.",
+"f": "Atención sociosanitaria",
+"v": 0
+},
+{
+"id": "ex-037",
+"t": "exC",
+"q": "¿Quiénes tienen derecho, dentro del ámbito de aplicación de la Ley de promoción de la autonomía personal y atención a personas en situación de dependencia a recibir dicha prestación?",
+"o": [
+"Tendrán derecho a las prestaciones y servicios previstos en la presente Ley las personas mayores de sesenta y cinco años que tengan la consideración de andaluces o extranjeros, apátridas o refugiados con residencia en cualquier municipio de Andalucía, así como aquellas otras personas que se encuentren en reconocido estado de necesidad.",
+"Podrá establecerse reglamentariamente que todas o algunas de las previsiones de la presente Ley resulten de aplicación a quienes, reuniendo las demás condiciones fijadas en los apartados anteriores, hayan cumplido los cincuenta y cinco años de edad.",
+"a y b son correctas."
+],
+"c": 2,
+"e": "Ambos enunciados recogen el ámbito de aplicación de la ley andaluza de personas mayores (65 años, ampliable reglamentariamente a 55).",
+"f": "Ley 6/1999 de atención a las personas mayores, art. 2",
+"v": 0
+},
+{
+"id": "ex-038",
+"t": "exD",
+"q": "Una vez que nos llega una resolución de la Junta de Andalucía con horas de Ayuda a Domicilio por Dependencia para un usuario al que hay que darle de alta en el SAD, procedemos a hablar con los familiares y estos nos trasladan que desean esperar 20 días para empezar el alta porque se encuentran fuera de la localidad. ¿Cuál sería el procedimiento a seguir?",
+"o": [
+"Se tramita la Baja Definitiva del SAD al no poder darse de alta al servicio.",
+"Se tramita solicitud de aplazamiento para tramitar el alta en la fecha indicada.",
+"Quedará en lista de espera para volver a retomar en un plazo máximo de 3 meses."
+],
+"c": 1,
+"e": "Si la familia pide retrasar el inicio por un motivo que lo impide, se tramita un aplazamiento temporal del alta.",
+"f": "Manual de bienvenida SAD (tramitación de altas)",
+"v": 1
+},
+{
+"id": "ex-039",
+"t": "exC",
+"q": "¿Tienen los usuarios que estar obligados a declarar la situación patrimonial en los casos de ingreso en centros o servicios del Sistema Público, en los efectos establecidos en el artículo 30 de la Ley2/1988, de 4 de abril, de Servicios Sociales de Andalucía, y siendo computadas tanto las rentas y bienes de la persona mayor como de aquellos obligados a prestarle alimentos, sin perjuicio de que las personas que carezcan de recursos suficientes para abonar su importe tengan derecho a la exención o bonificación del pago del coste de servicios que reciban?",
+"o": [
+"Sí, los usuarios tienen que estar obligados a declarar la situación patrimonial en los casos de ingreso en centros o servicios del sistema público.",
+"No, estos usuarios no tienen obligación de declarar la situación patrimonial en los casos de ingreso en centros o servicios del sistema público.",
+"Ninguna de las anteriores."
+],
+"c": 0,
+"e": "Sí: a efectos del art. 30 de la Ley 2/1988, deben declarar su situación patrimonial, sin perjuicio de exenciones o bonificaciones.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-040",
+"t": "exC",
+"q": "Señala la respuesta incorrecta de los servicios incluidos dentro del Catálogo de Servicios de la Ley de promoción de autonomía personal y de atención a las personas en situación de dependencia.",
+"o": [
+"Teleasistencia.",
+"Servicio de Ayuda a Domicilio.",
+"Atención para el cuidado y mantenimiento de vehículos para personas con movilidad reducida."
+],
+"c": 2,
+"e": "El cuidado de vehículos no forma parte del Catálogo; sí lo están la teleasistencia y la ayuda a domicilio.",
+"f": "Ley 39/2006 de dependencia, art. 15",
+"v": 0
+},
+{
+"id": "ex-041",
+"t": "exC",
+"q": "El servicio de Teleasistencia tiene por finalidad la asistencia a los beneficiarios mediante el uso de tecnologías de la comunicación y de la información, con apoyo de los medios necesarios, en respuesta inmediata ante situaciones de emergencia, o de inseguridad, soledad y aislamiento, pero, ¿Puede el servicio de Teleasistencia ser complementario con el Servicio de Ayuda a Domicilio?",
+"o": [
+"Sí.",
+"No.",
+"Puede ser un servicio independiente o complementario al del servicio de ayuda a domicilio."
+],
+"c": 2,
+"e": "La teleasistencia puede ser un servicio independiente o complementario al de ayuda a domicilio.",
+"f": "Ley 39/2006 de dependencia, art. 22",
+"v": 0
+},
+{
+"id": "ex-042",
+"t": "exC",
+"q": "El servicio de Teleasistencia tiene por finalidad la asistencia a los beneficiarios mediante el uso de tecnologías de la comunicación y de la información, con apoyo de los medios necesarios, en respuesta inmediata ante situaciones de emergencia, o de inseguridad, soledad y aislamiento, pero, ¿Puede el servicio de Teleasistencia ser complementario con la atención Residencial?",
+"o": [
+"Sí.",
+"No.",
+"Puede ser un servicio independiente o complementario al de la atención Residencial."
+],
+"c": 1,
+"e": "La teleasistencia se presta a quienes no reciben servicios de atención residencial.",
+"f": "Ley 39/2006 de dependencia, art. 22",
+"v": 0
+},
+{
+"id": "ex-043",
+"t": "exC",
+"q": "El servicio de ayuda a domicilio lo constituye el conjunto de actuaciones llevadas a cabo en el domicilio de las personas en situación de dependencia con el fin de atender sus necesidades de la vida diaria, prestadas por entidades o empresas, acreditadas para esta función y podrán ser las siguientes:",
+"o": [
+"Servicios relacionados con la atención personal en la realización de las actividades de la vida diaria.",
+"Servicios relacionados con la atención de las necesidades domésticas o del hogar: limpieza, lavado, cocina u otros.",
+"Servicios relacionados con la atención personal en la realización de las actividades de la vida diaria y servicios relacionados con la atención de las necesidades domésticas o del hogar: limpieza, lavado, cocina u otros."
+],
+"c": 2,
+"e": "La ayuda a domicilio incluye tanto la atención personal como la atención de las necesidades domésticas.",
+"f": "Ley 39/2006 de dependencia, art. 23",
+"v": 0
+},
+{
+"id": "ex-044",
+"t": "exC",
+"q": "Respecto al servicio de ayuda a domicilio, ¿Podemos prestar separadamente los servicios relacionados con la atención personal de aquellos servicios relacionados con la atención doméstica?",
+"o": [
+"No, estos servicios sólo podrán prestarse conjuntamente.",
+"Sí, a petición de la necesidad del usuario una vez que acudamos al domicilio.",
+"Sí, excepcionalmente y de forma justificada, podrán prestarse separadamente, cuando así se disponga en el Programa Individual de Atención."
+],
+"c": 2,
+"e": "Solo excepcionalmente y de forma justificada, si así lo dispone el Programa Individual de Atención.",
+"f": "Ley 39/2006 de dependencia, art. 23",
+"v": 0
+},
+{
+"id": "ex-045",
+"t": "exC",
+"q": "La situación de dependencia se clasifica en distintos grados, define el Grado II de dependencia, dependencia severa:",
+"o": [
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria dos o tres veces al día, pero no quiere apoyo permanente de un cuidador o tiene necesidades de apoyo extenso para su autonomía personal.",
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día, y, por su pérdida total de autonomía física, mental, intelectual o sensorial, necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.",
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal."
+],
+"c": 0,
+"e": "Grado II (severa): ayuda para varias actividades básicas dos o tres veces al día, sin necesidad de apoyo permanente de un cuidador, o apoyo extenso.",
+"f": "Ley 39/2006 de dependencia, art. 26",
+"v": 0
+},
+{
+"id": "ex-046",
+"t": "exC",
+"q": "¿Quiénes inician el procedimiento para el reconocimiento de la situación de dependencia y del derecho a las prestaciones del sistema?",
+"o": [
+"El procedimiento se iniciará a instancia de la persona que pueda estar afectada por algún grado de dependencia.",
+"El procedimiento se iniciará por el representante de la persona que pueda estar afectada por algún grado de dependencia.",
+"El procedimiento se iniciará a instancia de la persona que pueda estar afectada por algún grado de dependencia o de quien ostente su representación."
+],
+"c": 2,
+"e": "Se inicia a instancia de la persona que pueda estar afectada o de quien ostente su representación.",
+"f": "Ley 39/2006 de dependencia, art. 28.1",
+"v": 0
+},
+{
+"id": "ex-047",
+"t": "exC",
+"q": "En el marco del procedimiento de reconocimiento de la situación de dependencia y las prestaciones correspondientes, los servicios sociales correspondientes del sistema público establecerán un programa individual de atención en el que se determinarán las modalidades de intervención más adecuadas a sus necesidades de entre los servicios y prestaciones económicas previstos en la resolución para su grado, con la participación, previa consulta y, en su caso, elección entre alternativas propuestas por parte del beneficiario, y, en su caso, de su familia o entidades tutelares que le representen. ¿Quién puede solicitar la revisión del Programa Individual de Atención?",
+"o": [
+"A instancia del interesado y de sus representantes legales.",
+"Con motivo del cambio de residencia a otra Comunidad Autónoma.",
+"A y B son correctas."
+],
+"c": 2,
+"e": "El PIA puede revisarse a instancia del interesado o sus representantes, de oficio y por cambio de residencia a otra comunidad autónoma.",
+"f": "Ley 39/2006 de dependencia, art. 29.2",
+"v": 0
+},
+{
+"id": "ex-048",
+"t": "exC",
+"q": "¿Cuáles son las causas para solicitar revisión del Grado de Dependencia y de la prestación reconocida?",
+"o": [
+"Mejoría o empeoramiento de la situación de dependencia.",
+"Error de diagnóstico o en la aplicación del correspondiente baremo.",
+"A y B son correctas."
+],
+"c": 2,
+"e": "El grado puede revisarse por mejoría o empeoramiento y por error de diagnóstico o en la aplicación del baremo.",
+"f": "Ley 39/2006 de dependencia, art. 30",
+"v": 0
+},
+{
+"id": "ex-049",
+"t": "exC",
+"q": "Los beneficiarios de las prestaciones de dependencia participarán en la financiación de las mismas, según el tipo y costes del servicio y de su capacidad económica personal, teniendo en cuenta su capacidad económica para la determinación de la cuantía de las prestaciones económicas, pero, si el usuario no dispone de recursos económicos, ¿Puede quedar fuera de la cobertura del Sistema?",
+"o": [
+"Sí, ya que debemos tener en cuenta su capacidad económica para la determinación de la cuantía de las prestaciones económicas.",
+"No, ya que debemos tendremos en cuenta la capacidad económica para la determinación de la cuantía de las prestaciones económicas, pero sólo se prestarán los servicios en los que la cuantía de las prestaciones económicas no salga a pagar por parte del usuario.",
+"No, ningún ciudadano quedará fuera de la cobertura del Sistema por no disponer de recursos económicos."
+],
+"c": 2,
+"e": "Ningún ciudadano quedará fuera de la cobertura del Sistema por no disponer de recursos económicos.",
+"f": "Ley 39/2006 de dependencia, art. 33",
+"v": 0
+},
+{
+"id": "ex-050",
+"t": "exC",
+"q": "Las infracciones leves de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia prescribirán...",
+"o": [
+"…A los seis meses.",
+"…Al año.",
+"…A los tres años."
+],
+"c": 1,
+"e": "Las infracciones prescriben al año las leves, a los tres años las graves y a los cuatro las muy graves.",
+"f": "Ley 39/2006 de dependencia, art. 46",
+"v": 0
+},
+{
+"id": "ex-051",
+"t": "exC",
+"q": "¿Cuál sería la graduación de las multas por infracciones graves según la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia?",
+"o": [
+"multa de hasta 300 euros a los cuidadores y hasta treinta mil euros a los proveedores de servicios.",
+"multa de trescientos a tres mil euros a los cuidadores; y de treinta mil uno a noventa mil euros a los proveedores de servicios.",
+"multa de trescientos a tres mil uno a seis mil euros a los cuidadores; y de noventa mil uno hasta un máximo de un millón euros a los proveedores de servicios."
+],
+"c": 1,
+"e": "Graves: de 301 a 3.000 € para cuidadores y de 30.001 a 90.000 € para proveedores de servicios.",
+"f": "Ley 39/2006 de dependencia, art. 45",
+"v": 0
+},
+{
+"id": "ex-052",
+"t": "exE",
+"q": "Dentro de las figuras jurídicas para la protección de las personas incapaces, define Tutela.",
+"o": [
+"Figura temporal que nombra el juez en los casos en que una persona necesita un curador o tutor urgentemente.",
+"Interviene solo en determinados actos establecidos en la sentencia, que los menores o pródigos no pueden realizar por sí solos.",
+"Es la figura más restrictiva. El tutor es una persona que cuida de la persona, administra su patrimonio o la representa. Podrá ser tutor: la persona que designe, el cónyuge, los padres, la persona o personas que, designadas en un testamento, el ascendiente, descendiente o hermano que designe el juez."
+],
+"c": 2,
+"e": "La tutela era la figura más restrictiva. Ojo: tras la Ley 8/2021 solo se aplica a menores no emancipados; para adultos hay curatela y otras medidas de apoyo.",
+"f": "Código Civil, reforma de la Ley 8/2021",
+"v": 0
+},
+{
+"id": "ex-054",
+"t": "exE",
+"q": "Define Atención Sociosanitaria.",
+"o": [
+"El Sistema Sociosanitario Andaluz para las personas mayores tiene por finalidad promover la salud y prevenir problemas de salud a través del desarrollo de programas de educación dirigidos al fomento de hábitos saludables de vida, a la prevención de accidentes y enfermedades, a evitar el uso abusivo de medicamentos y otros que se determinen de interés para el colectivo de personas mayores.",
+"El Sistema Sociosanitario Andaluz para las personas mayores tiene por finalidad la prestación, de forma integral y coordinada, de servicios propios de la atención sanitaria y de los servicios sociales, bien sean de carácter temporal o permanente.",
+"El Sistema Sociosanitario Andaluz para las personas mayores tiene por finalidad propiciar la permanencia de las personas mayores enfermas en su domicilio a través de la necesaria potenciación de los programas de atención médica y de enfermería domiciliaria."
+],
+"c": 1,
+"e": "Su finalidad es prestar de forma integral y coordinada servicios sanitarios y sociales, temporales o permanentes.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-055",
+"t": "exE",
+"q": "El Sistema Sociosanitario comprenderá, entre otras prestaciones…",
+"o": [
+"…Atención domiciliaria, atención en periodos de convalecencia y rehabilitación, cuidados paliativos. Reglamentariamente se definirán las estructuras y dispositivos necesarios para la correcta valoración de los casos, planificación y asignación de medidas, derivación y evaluación de los procesos.",
+"…Atención domiciliaria, atención en periodos de convalecencia y rehabilitación, cuidados paliativos, atención en estancias diurnas. Reglamentariamente se definirán las estructuras y dispositivos necesarios para la correcta valoración de los casos, planificación y asignación de medidas, derivación y evaluación de los procesos.",
+"…Atención domiciliaria, atención en periodos de convalecencia y rehabilitación, cuidados paliativos, atención en estancias diurnas y atención de larga duración. Reglamentariamente se definirán las estructuras y dispositivos necesarios para la correcta valoración de los casos, planificación y asignación de medidas, derivación y evaluación de los procesos."
+],
+"c": 2,
+"e": "Incluye atención domiciliaria, convalecencia y rehabilitación, cuidados paliativos, estancias diurnas y atención de larga duración.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-056",
+"t": "exE",
+"q": "¿Qué personas no podrá ser nombrada tutor según la Ley 8/2021 por la que se reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica?",
+"o": [
+"Los que por resolución judicial estuvieran privados o suspendidos en el ejercicio de la patria potestad o, total o parcialmente, de los derechos de guarda y protección.",
+"Los que hubieren sido legalmente removidos de una tutela, curatela o guarda anterior.",
+"a y b son correctas."
+],
+"c": 2,
+"e": "No pueden ser tutores ni quienes estén privados o suspendidos de la patria potestad ni quienes hayan sido removidos de una tutela anterior.",
+"f": "Código Civil, art. 216 (Ley 8/2021)",
+"v": 0
+},
+{
+"id": "ex-057",
+"t": "exE",
+"q": "¿Según la Ley 8/2021 por la que se reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica, puede ejercerse la tutela por más de un tutor?",
+"o": [
+"Para el nombramiento del tutor se preferirá a la persona designada por los progenitores en testamento o documento público notarial o al ascendiente o hermano que designe la autoridad judicial.",
+"La tutela se ejercerá por un solo tutor salvo cuando convenga separar como cargos distintos el de tutor de la persona y el de los bienes, o cuando los progenitores del tutelado hayan designado en testamento o documento público notarial más de un tutor para que ejerzan la tutela conjuntamente.",
+"Para el nombramiento del tutor se preferirá al ascendiente o hermano que designe la autoridad judicial"
+],
+"c": 1,
+"e": "La tutela la ejerce un solo tutor, salvo que convenga separar tutor de la persona y de los bienes o lo hayan dispuesto los progenitores.",
+"f": "Código Civil, art. 218 (Ley 8/2021)",
+"v": 0
+},
+{
+"id": "ex-058",
+"t": "exE",
+"q": "Según la Ley 6/1999, de 7 de julio, de atención y protección a las personas mayores, ¿Tiene la familia que velar por el cumplimiento de las obligaciones familiares en relación a las personas mayores?",
+"o": [
+"No.",
+"Sí.",
+"Sí, pero sólo en los casos en los que no colabore, ni participe la Administración Pública de Andalucía, ya que la función principal de los familiares es apoyar a la Administración Pública."
+],
+"c": 1,
+"e": "Sí: la ley atribuye a la familia el deber de velar por el cumplimiento de las obligaciones familiares con las personas mayores.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-059",
+"t": "exE",
+"q": "¿Cuál es el objetivo de los Servicios Sociales Comunitarios respecto a la Ley 6/1999, de 7 de julio, de atención y protección a las personas mayores?",
+"o": [
+"El objetivo básico de los Servicios Sociales Comunitarios será el de promover su integración y participación en la sociedad, favoreciendo el mantenimiento en su medio habitual y evitando su marginación.",
+"El objetivo básico de los Servicios Sociales Comunitarios será el de promover su integración y participación en la sociedad.",
+"El objetivo básico de los Servicios Sociales Comunitarios será el de favorecer el mantenimiento en su medio habitual y evitar su marginación."
+],
+"c": 0,
+"e": "Promover su integración y participación, favoreciendo que sigan en su medio habitual y evitando su marginación.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-060",
+"t": "exE",
+"q": "Señala la respuesta incorrecta respecto a los recursos comunitarios de los Servicios Sociales Comunitarios referente a la Ley 6/1999, de 7 de julio, de atención y protección a las personas mayores",
+"o": [
+"Los Servicios Sociales Comunitarios dispensarán prestaciones y servicios mediante actuaciones personalizadas, polivalentes, integradoras, complementarias, técnicas y preventivas tendentes a mejorar la calidad de vida de las personas mayores",
+"Los Servicios Sociales Comunitarios responderán a las necesidades de las personas mayores mediante información sobre recursos existentes, gestión de prestaciones, ayuda a domicilio y, en general, mediante la atención especial a personas con problemas de integración social.",
+"Los Servicios Sociales Comunitarios serán los promotores de integrar y hacer partícipe a la sociedad, favoreciendo el mantenimiento del mayor en su medio habitual y evitando su marginación."
+],
+"c": 2,
+"e": "Esa frase no recoge cómo actúan los Servicios Sociales Comunitarios; las otras dos sí describen sus prestaciones.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-061",
+"t": "exE",
+"q": "¿Cuál es la contribución que debe de realizar la Administración Pública respecto a la sensibilización con las personas mayores?",
+"o": [
+"Las Administraciones Públicas contribuirán a mejorar el conocimiento que la sociedad tiene sobre el proceso normal de envejecimiento, entendiendo como una fase más del proceso del ciclo vital, con toda la riqueza y diversidad que, al igual que otras etapas de la vida posee, realizando campañas de sensibilización social sobre las necesidades de las personas mayores.",
+"Las Administraciones Públicas contribuirán a impulsar la inclusión de contenidos relacionados con el envejecimiento en los niveles educativos obligatorios",
+"Las Administraciones Públicas contribuirán a fomentar la implantación de aquellos centros y programas necesarios para la formación de profesionales cuya actividad se desarrolle en relación con las personas mayores."
+],
+"c": 0,
+"e": "Las Administraciones contribuirán a mejorar el conocimiento del envejecimiento con campañas de sensibilización social.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-062",
+"t": "exE",
+"q": "Las situaciones de maltrato sobre personas mayores detectadas por cualesquiera órganos de las Administraciones Públicas serán inmediatamente puestas en conocimiento de…",
+"o": [
+"…La Administración del Estado.",
+"…La Comunidad Autónoma.",
+"…El Ministerio Fiscal."
+],
+"c": 2,
+"e": "Las situaciones de maltrato detectadas se ponen inmediatamente en conocimiento del Ministerio Fiscal.",
+"f": "Ley 6/1999 de atención a las personas mayores",
+"v": 0
+},
+{
+"id": "ex-063",
+"t": "exD",
+"q": "¿A cuántas horas diarias de Ayuda a Domicilio correspondería un Grado III de Dependencia de lunes a viernes?",
+"o": [
+"2:11 horas diarias de lunes a viernes.",
+"2:39 horas diarias de lunes a viernes.",
+"3:26 horas diarias de lunes a viernes."
+],
+"c": 2,
+"e": "El Grado III tiene hasta 70 horas al mes, unas 3:26 horas diarias de lunes a viernes.",
+"f": "Orden de 27 de julio de 2023 (intensidad del servicio)",
+"v": 0
+},
+{
+"id": "ex-064",
+"t": "exD",
+"q": "¿Puede un/a auxiliar de Ayuda a Domicilio prestar servicio en casa de un usuario/a si este tiene mascotas en el domicilio?",
+"o": [
+"Sí.",
+"No.",
+"Sí, siempre que el animal doméstico permanezca dentro de una estancia apartada durante la prestación del servicio."
+],
+"c": 2,
+"e": "Se presta el servicio si el animal permanece en una estancia apartada mientras está la auxiliar.",
+"f": "Manual de bienvenida SAD (protocolo con animales de compañía)",
+"v": 0
+},
+{
+"id": "ex-065",
+"t": "exD",
+"q": "¿A cuántas horas diarias de Ayuda a Domicilio correspondería un Grado II de Dependencia de lunes a viernes?",
+"o": [
+"2:11 horas diarias de lunes a viernes.",
+"1:04 horas diarias de lunes a viernes.",
+"3:26 horas diarias de lunes a viernes."
+],
+"c": 0,
+"e": "El Grado II tiene hasta 45 horas al mes, unas 2:11 horas diarias de lunes a viernes.",
+"f": "Orden de 27 de julio de 2023 (intensidad del servicio)",
+"v": 0
+},
+{
+"id": "ex-066",
+"t": "exD",
+"q": "Si un/a Auxiliar de Ayuda a Domicilio al realizar el mantenimiento del hogar observa resto de heces en el domicilio correspondientes al animal doméstico de el/la usuario/a, ¿Tiene obligación el/la Auxiliar SAD de limpiarlo?",
+"o": [
+"Sí, ya que el/la usuario/a es dependiente y no puede hacerlo por el/ella mismo/a.",
+"Sí, sólo en los casos a los que el/la auxiliar no le importe hacerlo.",
+"No, las personas auxiliares no realizaran cuidado de animales domésticos."
+],
+"c": 2,
+"e": "Las auxiliares no realizan el cuidado de animales domésticos.",
+"f": "Manual de bienvenida SAD (protocolo con animales de compañía)",
+"v": 0
+},
+{
+"id": "ex-067",
+"t": "exD",
+"q": "¿Tiene obligación las personas usuarias con un/a auxiliar de Ayuda a Domicilio de comunicar a la empresa que en su domicilio existen cámaras de videovigilancia?",
+"o": [
+"Sí.",
+"Sí, debiendo indicar las estancias donde esas cámaras de videovigilancia se encuentran instaladas.",
+"No, si esas cámaras se encuentran en zonas como la cocina o el salón, ya que no son zonas privadas del domicilio."
+],
+"c": 1,
+"e": "Debe informarse de la existencia de cámaras y de las estancias en que están, y se comunica a la auxiliar.",
+"f": "Manual de bienvenida SAD (alta y visita de valoración)",
+"v": 1
+},
+{
+"id": "ex-068",
+"t": "exD",
+"q": "¿Tiene obligación las personas usuarias con un/a auxiliar de Ayuda a Domicilio de comunicar a la empresa que en su domicilio existen animales domésticos?",
+"o": [
+"Sí.",
+"No, siempre que los animales domésticos se encuentren en una zona abierta del domicilio donde no transite la auxiliar.",
+"Sí, debiendo disponer de la documentación reglamentaria, y cartilla de vacunación."
+],
+"c": 2,
+"e": "Debe comunicarse a la empresa y disponer de la documentación reglamentaria y la cartilla de vacunación al día.",
+"f": "Manual de bienvenida SAD (animales de compañía)",
+"v": 1
+},
+{
+"id": "ex-069",
+"t": "exD",
+"q": "Las visitas de seguimiento por parte de la empresa de Ayuda a Domicilio, ¿Se harán siempre a petición de las personas usuarias?",
+"o": [
+"No, las visitas de seguimiento se realizarán a petición de las mismas por parte de las personas usuarias o para comprobar el buen funcionamiento del servicio por parte de la coordinadora SAD.",
+"No, las visitas de seguimiento se realizarán siempre que la coordinadora lo precise",
+"Sí, siempre que las personas usuarias o sus familiares lo requieran"
+],
+"c": 0,
+"e": "Se hacen a petición de las personas usuarias y también para comprobar el buen funcionamiento del servicio.",
+"f": "Manual de bienvenida SAD (supervisión y seguimiento)",
+"v": 0
+},
+{
+"id": "ex-070",
+"t": "exD",
+"q": "¿Qué periodicidad tiene estipulado el Servicio de Ayuda a Domicilio respecto a las visitas de seguimiento?",
+"o": [
+"Anual.",
+"Semestral.",
+"Trimestral."
+],
+"c": 0,
+"e": "En situación normalizada, las personas usuarias se visitan anualmente, y además cuando hay incidencias.",
+"f": "Manual de bienvenida SAD (supervisión y seguimiento)",
+"v": 1
+},
+{
+"id": "ex-071",
+"t": "exD",
+"q": "Cuando un usuario del Servicio de Ayuda a Domicilio ingresa en residencia de forma privada, ¿Cuál sería el motivo que debemos de poner en su baja definitiva?",
+"o": [
+"Extinción del servicio por renuncia voluntaria.",
+"Revisión PIA: Se prescribe otro servicio.",
+"Revisión PIA por cambios en las condiciones de la resolución."
+],
+"c": 0,
+"e": "Si ingresa en residencia privada y quiere seguir allí pasado un mes, firma la renuncia: extinción por renuncia voluntaria.",
+"f": "Manual de bienvenida SAD (suspensiones y extinción)",
+"v": 1
+},
+{
+"id": "ex-072",
+"t": "exD",
+"q": "Cuando un usuario del Servicio de Ayuda a Domicilio ingresa en residencia de forma pública, ¿Cuál sería el motivo que debemos de poner en su baja definitiva?",
+"o": [
+"Extinción del servicio por renuncia voluntaria",
+"Revisión PIA: Se prescribe otro servicio.",
+"Revisión PIA por cambios en las condiciones de la resolución."
+],
+"c": 1,
+"e": "Con plaza pública, en la revisión del PIA se sustituye la ayuda a domicilio por otro servicio.",
+"f": "Manual de bienvenida SAD (suspensiones y extinción)",
+"v": 1
+},
+{
+"id": "ex-073",
+"t": "exD",
+"q": "Dentro del Servicio de Ayuda a Domicilio nos encontramos con un usuario que posee una resolución conjunta en varios domicilios, siendo uno de ellos en el término municipal de Jerez de la Frontera, ¿Como se llama el Plan designado para catalogar este tipo de resoluciones?",
+"o": [
+"Plan Cigüeña.",
+"Plan Concertado.",
+"Plan Golondrina."
+],
+"c": 2,
+"e": "Las resoluciones con estancia temporal en varios municipios se conocen como Plan Golondrina.",
+"f": "Orden de 27 de julio de 2023 (estancias en varios municipios)",
+"v": 0
+},
+{
+"id": "ex-074",
+"t": "exD",
+"q": "Se excluyen expresamente del Servicio de Ayuda a Domicilio las siguientes actuaciones:",
+"o": [
+"La atención a otros miembros de la unidad de convivencia que no hayan sido contemplados en la valoración, propuesta técnica y concesión del servicio.",
+"Las actuaciones de carácter sanitario y otras que requieran una cualificación profesional especifica.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Se excluyen la atención a otros miembros no contemplados en la prescripción y las actuaciones sanitarias o que requieran cualificación específica.",
+"f": "Orden de 27 de julio de 2023 (actuaciones excluidas)",
+"v": 1
+},
+{
+"id": "ex-075",
+"t": "exD",
+"q": "Según la guía de actuación, documento para facilitar la práctica diaria en la atención domiciliaria, el cuadrante de trabajo y horario:",
+"o": [
+"Se facilitará a las auxiliares de ayuda a domicilio de manera orientativo.",
+"Se facilitará a las auxiliares de ayuda a domicilio y debe realizarse tal y como viene indicado.",
+"Se facilitará a las auxiliares de ayuda a domicilio y debe realizarse tal y como viene indicado, salvo que concurra alguna circunstancia que obligue al cambio."
+],
+"c": 2,
+"e": "El cuadrante debe seguirse tal y como está indicado, salvo que concurra alguna circunstancia que obligue a cambiarlo.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 0
+},
+{
+"id": "ex-076",
+"t": "exD",
+"q": "Las personas usuarias del Servicio de Ayuda a Domicilio tienen derecho a:",
+"o": [
+"Ser informadas sobre cualquier situación que afecte a su servicio.",
+"Recibir orientación sobre los recursos alternativos que, en su caso, resulten necesarios.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Las personas usuarias tienen derecho a ser informadas de lo que afecte a su servicio y a recibir orientación sobre recursos alternativos.",
+"f": "Orden de 27 de julio de 2023 (derechos de las personas usuarias)",
+"v": 0
+},
+{
+"id": "ex-077",
+"t": "exE",
+"q": "La Renta mínima de Inserción Social en Andalucía se compone:",
+"o": [
+"Un plan de inclusión sociolaboral.",
+"Una cuantía económica.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "La Renta Mínima de Inserción Social combina un plan de inclusión sociolaboral y una prestación económica.",
+"f": "Decreto-ley 3/2017 (Renta Mínima de Inserción Social en Andalucía)",
+"v": 0
+},
+{
+"id": "ex-078",
+"t": "exE",
+"q": "Requisitos para acceder a la Renta Mínima de Inserción:",
+"o": [
+"Los miembros de la unidad familiar deben estar empadronados en un municipio de Andalucía, en un mismo domicilio. Generalmente se deberá estar empadronado durante al menos un año para cumplir este requisito.",
+"Los miembros de la unidad familiar deben estar empadronados en un municipio de Andalucía, en un mismo domicilio. Generalmente se deberá estar empadronado durante al menos dos años para cumplir este requisito.",
+"Los miembros de la unidad familiar deben estar empadronados en un municipio de Andalucía, en un mismo domicilio. Generalmente se deberá estar empadronado durante al menos 6 meses para cumplir este requisito."
+],
+"c": 0,
+"e": "Como regla general se exige un año de empadronamiento en Andalucía.",
+"f": "Decreto-ley 3/2017 (Renta Mínima de Inserción Social en Andalucía)",
+"v": 0
+},
+{
+"id": "ex-079",
+"t": "exE",
+"q": "El derecho al ingreso mínimo vital se suspenderá por las siguientes causas:",
+"o": [
+"Incumplimiento temporal por parte de la persona beneficiaria, del titular o de algún miembro de su unidad de convivencia de las obligaciones asumidas al acceder a la prestación.",
+"Cautelarmente en caso de indicios de incumplimiento por parte de la persona beneficiaria, del titular o de algún miembro de su unidad de convivencia de los requisitos establecidos o las obligaciones asumidas al acceder a la prestación, cuando así se resuelva por parte de la entidad gestora.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Se suspende por incumplimiento temporal de obligaciones y, cautelarmente, ante indicios de incumplimiento.",
+"f": "Ley 19/2021 del ingreso mínimo vital, art. 18",
+"v": 0
+},
+{
+"id": "ex-080",
+"t": "exE",
+"q": "El derecho a la prestación de ingreso mínimo vital se extinguirá por las siguientes causas:",
+"o": [
+"Salida del territorio nacional sin comunicación ni justificación a la entidad gestora durante un periodo, continuado o no, superior a noventa días naturales al año.",
+"Salida del territorio nacional previa comunicación o justificación a la entidad gestora durante un periodo, continuado o no, superior a noventa días naturales al año.",
+"La salida del territorio nacional con o sin comunicación y/o justificación a la entidad gestora durante un periodo, continuado no es motivo de extinción."
+],
+"c": 0,
+"e": "Se extingue por salir del territorio nacional sin comunicarlo ni justificarlo más de 90 días naturales al año.",
+"f": "Ley 19/2021 del ingreso mínimo vital, art. 19",
+"v": 0
+},
+{
+"id": "ex-081",
+"t": "exE",
+"q": "Las personas titulares del ingreso mínimo vital estarán sujetas durante el tiempo de percepción de la prestación a las siguientes obligaciones:",
+"o": [
+"Comunicar cualquier cambio o situación que pudiera dar lugar a la modificación, suspensión o extinción de la prestación, en el plazo de 15 días naturales desde que estos se produzcan.",
+"Comunicar cualquier cambio o situación que pudiera dar lugar a la modificación, suspensión o extinción de la prestación, en el plazo de treinta días naturales desde que estos se produzcan.",
+"Comunicar cualquier cambio o situación que pudiera dar lugar a la modificación, suspensión o extinción de la prestación, en el plazo de 60 días naturales desde que estos se produzcan."
+],
+"c": 1,
+"e": "Los cambios deben comunicarse en el plazo de treinta días naturales.",
+"f": "Ley 19/2021 del ingreso mínimo vital, art. 36",
+"v": 0
+},
+{
+"id": "ex-082",
+"t": "exE",
+"q": "Según la ley 40/2003. de 18 de noviembre, de protección a las familias numerosas, se entiende como familia numerosa:",
+"o": [
+"Se entiende por familia numerosa la integrada por uno o dos ascendientes con tres o más hijos, sean o no comunes.",
+"Se entiende por familia numerosa la integrada por uno o dos ascendientes con dos hijos comunes, siempre que al menos uno de éstos sea discapacitado o éste incapacitado para trabajar",
+"Se entiende por familia numerosa el padre o la madre separados o divorciados, con tres o más hijos comunes, aunque estén en distintas unidades familiares, siempre que se encuentren bajo su dependencia económica, aunque no vivan en el domicilio conyugal."
+],
+"c": 0,
+"e": "Familia numerosa es la de uno o dos ascendientes con tres o más hijos, sean o no comunes.",
+"f": "Ley 40/2003 de familias numerosas, art. 2",
+"v": 0
+},
+{
+"id": "ex-083",
+"t": "exE",
+"q": "Para que se reconozca y mantengan el derecho a ostentar la condición de familia numerosa, los hijos o hermanos deberán reunir las siguientes condiciones:",
+"o": [
+"Ser solteros y menores de 21 años de edad, o ser discapacitado o estar incapacitado para trabajar, cualquiera que fuese su edad.",
+"El hijo obtenga unos ingresos no superiores, en cómputo anual, al salario mínimo interprofesional vigente, incluidas las pagas extraordinarias.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Los hijos deben ser solteros y menores de 21 años (o con discapacidad) y depender económicamente, con ingresos bajo el umbral legal.",
+"f": "Ley 40/2003 de familias numerosas, art. 3",
+"v": 0
+},
+{
+"id": "ex-084",
+"t": "exE",
+"q": "Las familias numerosas, por razón del número de hijos que reúnan las condiciones de los artículos 2 y 3 de esta ley, se clasificarán en algunas de las siguientes categorías:",
+"o": [
+"No existe clasificación por razón del número de hijos.",
+"Especial, las de cinco o más hijos y las de cuatro hijos de los cuales al menos tres procedan de parto, adopción o acogimiento permanente o preadoptivo múltiples y general, las restantes unidades familiares.",
+"Especial, las de cuatro o más hijos y las de tres hijos de los cuales al menos dos procedan de parto, adopción o acogimiento permanente o preadoptivo múltiples y general, las restantes unidades familiares."
+],
+"c": 1,
+"e": "Categoría especial: cinco o más hijos, o cuatro si al menos tres proceden de parto, adopción o acogimiento múltiple.",
+"f": "Ley 40/2003 de familias numerosas, art. 4",
+"v": 0
+},
+{
+"id": "ex-085",
+"t": "exE",
+"q": "Las Administraciones públicas competentes establecerán un régimen de exenciones y bonificaciones para los miembros de las familias numerosas que tengan reconocida tal condición, en relación con las tasas y precios por la prestación de servicios o la realización de actividades de su competencia en los siguientes ámbitos:",
+"o": [
+"Los transportes públicos, urbanos e interurbanos, sin perjuicio de lo establecido en el artículo 20 de la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres.",
+"El acceso a las pruebas de selección para el ingreso en la función pública y no a los bienes y servicios sociales, culturales, deportivos y de ocio.",
+"El acceso a los bienes y servicios sociales, culturales, deportivos y de ocio y no al acceso a las pruebas de selección para el ingreso en la función pública."
+],
+"c": 0,
+"e": "Las bonificaciones alcanzan, entre otros, a los transportes públicos; las otras opciones excluyen ámbitos que sí están incluidos.",
+"f": "Ley 40/2003 de familias numerosas, art. 12",
+"v": 0
+},
+{
+"id": "ex-086",
+"t": "exE",
+"q": "La Administración General del Estado, en el ámbito de sus competencias, deberá garantizar a las familias numerosas beneficios en relación con el acceso a la vivienda habitual en las siguientes materias:",
+"o": [
+"Facilitar el cambio a otra vivienda protegida de mayor superficie cuando se produzca una ampliación del número de miembros de la familia numerosa.",
+"Adjudicación de viviendas protegidas, estableciendo una superior puntuación en los baremos aplicables o, en su caso, un cupo reservado de viviendas en las promociones.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Ambas medidas están previstas para el acceso a la vivienda habitual.",
+"f": "Ley 40/2003 de familias numerosas, art. 11",
+"v": 0
+},
+{
+"id": "ex-087",
+"t": "exE",
+"q": "Las familias de acogida consta de una pareja o un único adulto que acoge a uno o más niños de manera temporal mientras que no puedan vivir en su familia de origen o mientras no encuentren un hogar permanente.",
+"o": [
+"Son familias temporales que se encargan de ofrecer a menores en situación de necesidad el mejor entorno posible hasta que sean adoptados definitivamente o hasta que su familia biológica pueda ocuparse de ellos. El acogimiento puede ser de urgencia, de corta duración (hasta 2 años), de larga duración (más de 2 años) o de fines de semana y vacaciones escolares.",
+"Son familias temporales que se encargan de ofrecer a menores en situación de necesidad el mejor entorno posible hasta que sean adoptados definitivamente o hasta que su familia biológica pueda ocuparse de ellos. El acogimiento puede ser de urgencia, de corta duración (hasta 1año), de larga duración (más de 1 años) o de fines de semana y vacaciones escolares.",
+"Son familias temporales que se encargan de ofrecer a menores en situación de necesidad el mejor entorno posible hasta que sean adoptados definitivamente. El acogimiento puede ser de urgencia, de corta duración (hasta 1año), de larga duración (más de 1 años) o de fines de semana y vacaciones escolares."
+],
+"c": 0,
+"e": "Según el enunciado del examen, el acogimiento de corta duración llega hasta 2 años y el de larga duración supera los 2 años.",
+"f": "Protección de menores (acogimiento familiar)",
+"v": 0
+},
+{
+"id": "ex-088",
+"t": "exE",
+"q": "Se define el concepto de Familia como:",
+"o": [
+"Un grupo de personas unidas por el parentesco. Esta unión se puede conformar por vínculos consanguíneos o por un vínculo constituido y reconocido legal y socialmente, como es el matrimonio.",
+"Un grupo de personas unidas por el parentesco. Esta unión se puede conformar por vínculos consanguíneos o por un vínculo constituido y reconocido legal y socialmente, como es el matrimonio o la adopción.",
+"Un grupo de personas unidas por el parentesco. Esta unión se conforma por vínculos consanguíneos."
+],
+"c": 1,
+"e": "La familia se basa en el parentesco por consanguinidad o por vínculos reconocidos legalmente, como el matrimonio o la adopción.",
+"f": "Concepto de familia",
+"v": 0
+},
+{
+"id": "ex-089",
+"t": "exD",
+"q": "El Reglamento que regula el servicio municipal de ayuda a Domicilio se define:",
+"o": [
+"Como una prestación realizada preferentemente en el domicilio, que proporciona mediante personal cualificado y supervisado, un conjunto de actuaciones preventivas, formativas y rehabilitadoras a las personas y unidades de convivencia con dificultades para permanecer o desenvolverse en su medio habitual.",
+"Como una prestación realizada preferentemente en el domicilio, que proporciona mediante personal cualificado, un conjunto de actuaciones preventivas, y rehabilitadoras a las personas con dificultades para permanecer o desenvolverse en su medio habitual.",
+"Como una prestación realizada únicamente en el domicilio, que proporciona mediante personal cualificado, un conjunto de actuaciones preventivas, a las personas con dificultades para permanecer o desenvolverse en su medio habitual."
+],
+"c": 0,
+"e": "Es una prestación preferentemente en el domicilio, con personal cualificado y supervisado, preventiva, formativa y rehabilitadora.",
+"f": "Reglamento municipal del SAD, art. 2",
+"v": 1
+},
+{
+"id": "ex-090",
+"t": "exD",
+"q": "El servicio de ayuda a domicilio tiene las siguientes características:",
+"o": [
+"Es de carácter público, polivalente, normalizador, educativo y técnico.",
+"Es de carácter domiciliario, global, integrador, preventivo y transitorio.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Entre sus características: público, polivalente, normalizador, domiciliario, global, integrador, preventivo, transitorio, educativo y técnico.",
+"f": "Reglamento municipal del SAD, art. 3",
+"v": 1
+},
+{
+"id": "ex-091",
+"t": "exD",
+"q": "Los destinatarios del Servicio de Ayuda a domicilio:",
+"o": [
+"Podrán recibir el servicio Municipal de Ayuda a Domicilio todas aquellas personas y unidades de convivencia que carezcan o tengan mermada la autonomía, temporal o permanente, para mantenerse en su medio habitual de vida y que estén empadronados en Jerez de la Fra.",
+"Podrán recibir el servicio Municipal de Ayuda a Domicilio todas aquellas personas y que carezcan de autonomía, temporal o permanente, para mantenerse en su medio habitual de vida y que estén empadronados en Jerez de la Fra.",
+"Podrán recibir el servicio Municipal de Ayuda a Domicilio todas aquellas personas y unidades de convivencia que carezcan o tengan mermada la autonomía, temporal o permanente, para mantenerse en su medio habitual de vida, independientemente de donde se encuentren empadronados."
+],
+"c": 0,
+"e": "Personas y unidades de convivencia con autonomía mermada, temporal o permanentemente, y empadronadas en Jerez de la Frontera.",
+"f": "Reglamento municipal del SAD, art. 4",
+"v": 1
+},
+{
+"id": "ex-092",
+"t": "exD",
+"q": "El servicio de Ayuda a Domicilio pretende conseguir los siguientes objetivos:",
+"o": [
+"Promover la autonomía personal en el medio habitual, atendiendo las necesidades de personas con dificultades para la realización de las actividades básicas de la vida diaria.",
+"Servir como medida de desahogo familiar apoyando a las personas cuidadoras en su relación de cuidado y atención.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Entre sus objetivos están promover la autonomía personal y servir de desahogo familiar a las personas cuidadoras.",
+"f": "Reglamento municipal del SAD, art. 6",
+"v": 1
+},
+{
+"id": "ex-093",
+"t": "exD",
+"q": "Las actuaciones de carácter personal en el servicio de Ayuda a Domicilio:",
+"o": [
+"Son aquellas actividades y tareas que fundamentalmente recaen sobre las personas usuarias dirigidas a promover y mantener su autonomía personal.",
+"Son aquellas actividades y tareas que fundamentalmente recaen sobre las personas usuarias dirigidas a promover y mantener su autonomía personal, a fomentar hábitos adecuados de conducta y a adquirir habilidades básicas.",
+"Son aquellas actividades que recaen sobre las personas usuarias y miembros de la unidad familiar, dirigidas a promover y mantener su autonomía personal, a fomentar hábitos adecuados de conducta y a adquirir habilidades básicas."
+],
+"c": 1,
+"e": "Recaen sobre la persona usuaria y buscan mantener su autonomía, fomentar hábitos adecuados y adquirir habilidades básicas.",
+"f": "Reglamento municipal del SAD (actuaciones de carácter personal)",
+"v": 0
+},
+{
+"id": "ex-094",
+"t": "exD",
+"q": "Para la prescripción del servicio de Ayuda a Domicilio se tendrán en cuenta los siguientes criterios.",
+"o": [
+"No padecer ningún miembro de la unidad de convivencia enfermedad infecto contagiosa aunque esté controlada, o enfermedad mental grave, aunque esté controlada o alteraciones para la convivencia.",
+"No padecer ningún miembro de la unidad de convivencia enfermedad infecto contagiosa no controlada, o enfermedad mental grave no controlada o alteraciones para la convivencia.",
+"No padecer la persona usuaria enfermedad infecto contagiosa no controlada, o enfermedad mental grave no controlada o alteraciones para la convivencia."
+],
+"c": 1,
+"e": "Ningún miembro de la unidad de convivencia debe padecer enfermedad infectocontagiosa o mental grave no controlada ni alteraciones para la convivencia.",
+"f": "Reglamento municipal del SAD (criterios de prescripción)",
+"v": 1
+},
+{
+"id": "ex-095",
+"t": "exD",
+"q": "La prestación de la Ayuda a Domicilio será incompatible con otros servicios o prestaciones de análogo contenido reconocidos por cualquier entidad pública o privada:",
+"o": [
+"Con el servicio de teleasistencia.",
+"Con el Centro de Día con un máximo de 22 horas mensuales de lunes a viernes, para la realización de actuaciones de carácter personal.",
+"Con el ingreso en Centro residencial."
+],
+"c": 2,
+"e": "Es compatible con teleasistencia y con Centro de Día hasta 22 horas mensuales; no con el ingreso en un centro residencial.",
+"f": "Reglamento municipal del SAD (compatibilidades)",
+"v": 1
+},
+{
+"id": "ex-096",
+"t": "exD",
+"q": "Son motivos de interrupción en la prestación del Servicio, con propuestas de extinción:",
+"o": [
+"La ausencia voluntaria del domicilio por el usuario por período consecutivo superior a un mes o diez días de servicio, consecutivo o no por cada año natural.",
+"La ausencia voluntaria del domicilio por el usuario por período no superior a un mes, o hasta 10 días de servicio, consecutivos o no, por cada año natural.",
+"La ausencia involuntaria del domicilio por el/la usuario/a por circunstancias sobrevenidas."
+],
+"c": 0,
+"e": "Es motivo la ausencia voluntaria superior a un mes o a 10 días de servicio, consecutivos o no, por año natural.",
+"f": "Reglamento municipal del SAD (interrupción y extinción)",
+"v": 1
+},
+{
+"id": "ex-097",
+"t": "exD",
+"q": "Las personas usuarias del servicio de Ayuda a Domicilio tienen derecho a:",
+"o": [
+"Recibir adecuadamente el servicio con el contenido y la duración que en cada caso se prescriba.",
+"Ser oídos en cuantas incidencias relevantes observen en la prestación del servicio, así, como a conocer los cauces formales establecidos para formular quejas y sugerencias.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Las personas usuarias tienen ambos derechos.",
+"f": "Reglamento municipal del SAD (derechos)",
+"v": 0
+},
+{
+"id": "ex-098",
+"t": "exF",
+"q": "La ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, entiende por discriminación indirecta:",
+"o": [
+"Se entiende por discriminación indirecta por razón de sexo la situación en que la aplicación de una disposición, criterio o práctica aparentemente neutros pone a las personas de un sexo en desventaja particular con respecto a las personas del otro, aunque dicha disposición, criterio o práctica pueda justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados.",
+"Se entiende por discriminación indirecta por razón de sexo la situación en que la aplicación de una disposición, criterio o práctica aparentemente neutros pone a las personas de un sexo en desventaja particular con respecto a las personas del otro, salvo que la aplicación de dicha disposición, criterio o práctica pueda justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados.",
+"Se entiende por discriminación indirecta por razón de raza la situación en que la aplicación de una disposición, criterio o práctica aparentemente neutros pone a las personas de un sexo en desventaja particular con respecto a las personas del otro, aunque dicha disposición, criterio o práctica pueda justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados."
+],
+"c": 1,
+"e": "Es discriminación indirecta salvo que la práctica pueda justificarse objetivamente por una finalidad legítima con medios necesarios y adecuados.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía, art. 3",
+"v": 0
+},
+{
+"id": "ex-099",
+"t": "exF",
+"q": "La ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, entiende por acoso por razón de sexo:",
+"o": [
+"Se entiende por acoso por razón de sexo el referido a comportamientos que tengan como causa o estén vinculados con su condición de mujer o de hombre y tengan como propósito o produzcan el efecto de atentar contra la dignidad de las mujeres y/o hombres y crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo, cualquiera que sea el ámbito en el que se produzca, incluido el laboral.",
+"Se entiende por acoso por razón de sexo el referido a comportamientos que tengan como causa o estén vinculados con su condición de mujer y produzcan el efecto de atentar contra la dignidad de las mujeres y crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo, cualquiera que sea el ámbito en el que se produzca, incluido el laboral.",
+"Se entiende por acoso por razón de sexo el referido a comportamientos que tengan como causa o estén vinculados con su condición de mujer y tengan como propósito o produzcan el efecto de atentar contra la dignidad de las mujeres y crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo, cualquiera que sea el ámbito en el que se produzca, incluido el laboral."
+],
+"c": 2,
+"e": "La ley andaluza lo vincula a la condición de mujer y a su propósito o efecto de atentar contra su dignidad.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía, art. 3",
+"v": 0
+},
+{
+"id": "ex-100",
+"t": "exF",
+"q": "La consecución del objeto de la ley12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, serán principios generales de actuación de los poderes públicos de Andalucía, en el marco de sus competencias:",
+"o": [
+"La igualdad de trato entre mujeres y hombres, que supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, en los ámbitos económico, político, social, laboral, cultural y educativo, en particular, en lo que se refiere al empleo, a la formación profesional y a las condiciones de trabajo.",
+"La igualdad de trato entre mujeres y hombres, que supone la ausencia de toda discriminación, directa, por razón de sexo, en los ámbitos económico, político, social, laboral, cultural y educativo, en particular, en lo que se refiere al empleo, a la formación profesional y a las condiciones de trabajo.",
+"La igualdad de trato entre mujeres y hombres, que supone la ausencia de toda discriminación, directa, por razón de sexo, en los ámbitos económico y laboral, en particular, en lo que se refiere al empleo, a la formación profesional y a las condiciones de trabajo."
+],
+"c": 0,
+"e": "Supone la ausencia de toda discriminación, directa o indirecta, en los ámbitos económico, político, social, laboral, cultural y educativo.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía, art. 4",
+"v": 0
+},
+{
+"id": "ex-102",
+"t": "exF",
+"q": "La ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, Igualdad de oportunidades en el acceso al empleo.:",
+"o": [
+"Será un objetivo prioritario de la actuación de la Administración de la Junta de Andalucía la igualdad de oportunidades en el empleo. A tal efecto, se llevarán a cabo políticas de fomento del empleo y actividad empresarial que impulsen la presencia de mujeres y hombres en el mercado de trabajo con un empleo de calidad, y una mejor conciliación de la vida laboral, familiar y personal.",
+"La Administración de la Junta de Andalucía desarrollará las medidas de acción positiva destinadas a garantizar la igualdad de oportunidades y la superación de las situaciones de segregación profesional, tanto vertical como horizontal, así como las que supongan desigualdades retributivas.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Ambas medidas forman parte de la igualdad de oportunidades en el acceso al empleo.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía",
+"v": 0
+},
+{
+"id": "ex-103",
+"t": "exF",
+"q": "La ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, en su art. 33 Protección frente al acoso sexual y al acoso por razón de sexo, establece:",
+"o": [
+"La Administración de la Junta de Andalucía adoptará las medidas necesarias para una protección eficaz frente al acoso sexual y el acoso por razón de sexo, tanto en el ámbito de la Administración Pública como en el de las empresas privadas.",
+"La Administración de la Junta de Andalucía adoptará las medidas necesarias para una protección eficaz frente al acoso sexual y el acoso por razón de sexo, en el ámbito de la Administración Pública.",
+"La Administración del Estado adoptará las medidas necesarias para una protección eficaz frente al acoso sexual y el acoso por razón de sexo, tanto en el ámbito de la Administración Pública como en el de las empresas privadas."
+],
+"c": 0,
+"e": "La protección alcanza tanto a la Administración Pública como a las empresas privadas.",
+"f": "Ley 12/2007 de igualdad de género en Andalucía, art. 33",
+"v": 0
+},
+{
+"id": "ex-104",
+"t": "exF",
+"q": "Según la ley 7/2018 de 30 de julio, de Medidas de Prevención y Protección Integral contra la violencia de Género, se consideran víctimas de violencia de género:",
+"o": [
+"La mujer que, por el hecho de serlo, independientemente de su edad, orientación o identidad sexual, origen, etnia, religión, o cualquier otra condición o circunstancia personal o social, sufra un daño o perjuicio sobre su persona. A estos efectos, el término “mujer” incluye a las mayores de edad que puedan sufrir violencia de género.",
+"La mujer que, por el hecho de serlo, independientemente de su edad, orientación o identidad sexual, origen, etnia, religión, o cualquier otra condición o circunstancia personal o social, sufra un daño o perjuicio sobre su persona. A estos efectos, el término “mujer” incluye a las menores de edad que puedan sufrir violencia de género.",
+"La mujer que, por el hecho de serlo, independientemente de su edad, orientación o identidad sexual, origen, etnia, religión, o cualquier otra condición o circunstancia personal o social, sufra un daño sobre su persona."
+],
+"c": 1,
+"e": "A estos efectos, el término «mujer» incluye a las menores de edad.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-105",
+"t": "exF",
+"q": "A efectos de lo previsto en la Ley 7/2018 de 30 de julio, de Medidas de Prevención y Protección Integral contra la violencia de Género, tendrán la consideración de actos de violencia de género, entre otros, las siguientes manifestaciones:",
+"o": [
+"El feminicidio, entendido como los homicidios o asesinatos de las mujeres motivados por una discriminación basada en el género. Se incluirán los homicidios o asesinatos cometidos en el ámbito de la pareja o expareja, así como otros crímenes que revelan que la base de la violencia es la discriminación por motivos de género, entendiendo por tales el infanticidio de niñas por estos motivos, el homicidio o asesinato vinculado a la violencia sexual y el homicidio o asesinato en el ámbito de la prostitución y la trata.",
+"La violencia en la pareja, ejercida contra una mujer por el hombre que sea su cónyuge con el que mantenga relaciones de afectividad, con o sin convivencia, cualquiera que sea el entorno en el que se produzca.",
+"Las agresiones y abusos sexuales realizados por hombres contra las mujeres mediante la utilización del sexo como arma de poder sobre aquellas, en el ámbito laboral."
+],
+"c": 0,
+"e": "El feminicidio está definido así en la ley; las otras opciones recortan o alteran la definición legal.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-107",
+"t": "exF",
+"q": "La Administración de la Junta de Andalucía desarrollará programas específicos para víctimas de violencia de género especialmente vulnerables, entre otras:",
+"o": [
+"Mujeres en el medio rural.",
+"Mujeres en el medio urbano.",
+"No existe ningún programa específico."
+],
+"c": 0,
+"e": "Se prevén programas específicos, entre otras, para mujeres en el medio rural.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-108",
+"t": "exF",
+"q": "La Administración de la Junta de Andalucía garantizará la protección de la infancia y la adolescencia.",
+"o": [
+"La Administración de la Junta de Andalucía facilitará atención psicológica especializada a las menores de edad que hayan sufrido violencia de género en el ámbito de relaciones de afectividad, aun cuando sean de carácter esporádico. Igualmente, facilitará orientación e información a las madres, padres y/o tutores de las menores atendidas.",
+"La Administración de la Junta de Andalucía facilitará atención psicológica especializada a las menores de edad que hayan sufrido violencia de género en el ámbito de relaciones de afectividad, cuando sean de carácter permanente. Igualmente, facilitará orientación e información a las madres, padres y/o tutores de las menores atendidas.",
+"La Administración de la Junta de Andalucía facilitará atención psicológica especializada a las menores de edad que hayan sufrido violencia de género, cuando sean de carácter permanente. Igualmente, facilitará orientación e información a las madres, padres y/o tutores de las menores atendidas."
+],
+"c": 0,
+"e": "Incluye a las menores que la hayan sufrido en relaciones de afectividad aunque sean esporádicas.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-109",
+"t": "exF",
+"q": "La Administración de la Junta de Andalucía garantizará protección a personas mayores, con discapacidad o en situación de dependencia que convivan con la mujer víctima de violencia de género.",
+"o": [
+"Falso.",
+"Verdadero.",
+"Solo en caso de muerte de la mujer víctima de violencia de género."
+],
+"c": 1,
+"e": "Es verdadero: la Junta garantiza protección a las personas mayores, con discapacidad o dependientes que convivan con la víctima.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-110",
+"t": "exF",
+"q": "En los supuestos en que se exija la acreditación de la situación de violencia de género para el reconocimiento de los derechos regulados en la presente Ley y de aquellos que se deriven de su desarrollo reglamentario, esta acreditación se realizará, según lo establecido para cada caso, a través de los siguientes medios:",
+"o": [
+"Certificación o informe de los servicios sociales y/o sanitarios de la Administración Pública competente.",
+"Atestado de la autoridad policial que acredite la existencia de indicios razonables sobre la condición de víctima.",
+"Ambas son correctas."
+],
+"c": 2,
+"e": "Se puede acreditar, entre otros medios, con informe de servicios sociales o sanitarios y con atestado policial.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-111",
+"t": "exF",
+"q": "Los Centros municipales de información a la mujer.",
+"o": [
+"No actuarán en coordinación con los organismos con competencia a nivel autonómico en materia de igualdad, violencia de género, administración de justicia, seguridad, educación, salud, servicios sociales y empleo, con la finalidad de homogeneizar en Andalucía el tratamiento y atención a las citadas víctimas.",
+"Actuarán en coordinación con los organismos con competencia a nivel autonómico en materia de igualdad, violencia de género, administración de justicia, seguridad, educación, salud, servicios sociales y empleo, con la finalidad de homogeneizar en Andalucía el tratamiento y atención a las citadas víctimas.",
+"Actuarán en coordinación con los organismos con competencia a nivel estatal en materia de igualdad, violencia de género, administración de justicia, seguridad, educación, salud, servicios sociales y empleo, con la finalidad de homogeneizar en Andalucía el tratamiento y atención a las citadas víctimas."
+],
+"c": 1,
+"e": "Actúan en coordinación con los organismos con competencia a nivel autonómico.",
+"f": "Ley 7/2018 de violencia de género de Andalucía",
+"v": 0
+},
+{
+"id": "ex-112",
+"t": "exD",
+"q": "En los cambios o sustituciones de auxiliares:",
+"o": [
+"La auxiliar debe comunicar lo antes posible a su coordinadora cualquier retraso, ausencia o suspensión de la auxiliar del servicio.",
+"La auxiliar debe comunicar lo antes posible al usuario cualquier retraso, ausencia o suspensión de la auxiliar del servicio.",
+"La persona usuaria debe comunicar a la coordinadora cualquier retraso o ausencia de la auxiliar del servicio."
+],
+"c": 0,
+"e": "Es la auxiliar quien comunica cuanto antes a su coordinadora cualquier retraso, ausencia o suspensión.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 0
+},
+{
+"id": "ex-113",
+"t": "exD",
+"q": "En la guía de Actuación del servicio de Ayuda a Domicilio:",
+"o": [
+"Existe la posibilidad de pactar con el usuario otros servicios o tareas que no estén dentro del comunicado de alta.",
+"Queda terminante prohibido pactar con el usuario otros servicios o tareas que no estén dentro del comunicado de alta.",
+"Existe la posibilidad de pactar con el usuario otros servicios o tareas que no estén dentro del comunicado de alta siempre y cuando sea comunicado a la coordinadora de forma inmediata."
+],
+"c": 1,
+"e": "Está prohibido pactar otros servicios o tareas no previstos por la empresa.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 1
+},
+{
+"id": "ex-114",
+"t": "exF",
+"q": "¿Cuáles son los trastornos mentales más comunes?",
+"o": [
+"Los trastornos de estado de ánimo y ansiedad",
+"Los trastornos de la personalidad, trastornos de ansiedad y de estado de ánimos.",
+"Los trastornos de personalidad."
+],
+"c": 0,
+"e": "Los más frecuentes son los trastornos de ansiedad y del estado de ánimo (depresión).",
+"f": "Organización Mundial de la Salud",
+"v": 0
+},
+{
+"id": "ex-115",
+"t": "exF",
+"q": "La Organización Mundial de la Salud (OMS) entiende la salud mental:",
+"o": [
+"Como un estado de bienestar mediante el cual el individuo es consciente de sus aptitudes y actitudes pudiendo afrontar la vida de manera fructífera, siendo capaz de contribuir a la comunidad.",
+"Como un estado de bienestar mediante el cual el individuo es consciente de sus aptitudes y puede afrontar cualquier trabajo de manera fructífera y productiva.",
+"Como un estado de bienestar mediante el cual el individuo es consciente de sus aptitudes y puede afrontar la vida o cualquier trabajo de manera fructífera y productiva, siendo capaz de contribuir a la comunidad."
+],
+"c": 2,
+"e": "La OMS habla de afrontar la vida, trabajar de forma productiva y contribuir a la comunidad.",
+"f": "Organización Mundial de la Salud",
+"v": 0
+},
+{
+"id": "ex-116",
+"t": "exF",
+"q": "Los tipos de exclusión Social relacionado con la salud mental engloban tres grandes grupos:",
+"o": [
+"Limitaciones políticas, económicas y sociales.",
+"Limitaciones políticas, económicas y familiares.",
+"Limitaciones políticas y económicas."
+],
+"c": 0,
+"e": "Se agrupan en limitaciones políticas, económicas y sociales.",
+"f": "Exclusión social y salud mental",
+"v": 0
+},
+{
+"id": "ex-117",
+"t": "exF",
+"q": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, define como igualdad de trato.",
+"o": [
+"la ausencia de toda discriminación directa o indirecta por motivo o por razón de discapacidad, en el empleo, en la formación y la promoción profesionales y en las condiciones de trabajo.",
+"la ausencia de discriminación directa por motivo o por razón de discapacidad, en el empleo, en la formación y la promoción profesionales y en las condiciones de trabajo.",
+"la ausencia de toda discriminación directa o indirecta por motivo o por razón de discapacidad, en el empleo y en las condiciones de trabajo."
+],
+"c": 0,
+"e": "Ausencia de toda discriminación directa o indirecta en el empleo, la formación y promoción profesionales y las condiciones de trabajo.",
+"f": "Real Decreto Legislativo 1/2013",
+"v": 0
+},
+{
+"id": "ex-118",
+"t": "exF",
+"q": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social establece la Cuota de reserva de puestos de trabajo para personas con discapacidad.",
+"o": [
+"Las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el 2 por 100 sean trabajadores con discapacidad.",
+"Las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el 5 por 100 sean trabajadores con discapacidad.",
+"Las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el 25 por 100 sean trabajadores con discapacidad."
+],
+"c": 0,
+"e": "Las empresas con 50 o más trabajadores deben reservar al menos un 2 % a personas con discapacidad.",
+"f": "Real Decreto Legislativo 1/2013, art. 42",
+"v": 0
+},
+{
+"id": "ex-119",
+"t": "exF",
+"q": "Los servicios sociales para personas con discapacidad y sus familias podrán ser prestados:",
+"o": [
+"Por las administraciones públicas a través de los cauces y mediante los recursos humanos, financieros y técnicos necesarios",
+"Por las administraciones públicas a través de los cauces y mediante los recursos financieros y técnicos necesarios.",
+"Tanto por las administraciones públicas como por entidades sin ánimo de lucro a través de los cauces y mediante los recursos humanos, financieros y técnicos necesarios."
+],
+"c": 2,
+"e": "Pueden prestarlos tanto las administraciones públicas como entidades sin ánimo de lucro.",
+"f": "Real Decreto Legislativo 1/2013",
+"v": 0
+},
+{
+"id": "ex-120",
+"t": "exF",
+"q": "Los centros ocupacionales tienen como finalidad:",
+"o": [
+"Asegurar los servicios de terapia ocupacional con el objeto de lograr su máximo desarrollo personal y, en los casos en los que fuera posible, facilitar su capacitación y preparación para el acceso al empleo.",
+"Asegurar los servicios de terapia ocupacional y de ajuste personal y social a las personas con discapacidad con el objeto de lograr su máximo desarrollo personal y, en los casos en los que fuera posible, facilitar su capacitación y preparación para el acceso al empleo.",
+"Asegurar los servicios de terapia ocupacional y de ajuste personal y social a las personas con discapacidad con el objeto de lograr un mínimo desarrollo personal."
+],
+"c": 1,
+"e": "Terapia ocupacional y ajuste personal y social para su máximo desarrollo y, cuando sea posible, preparar el acceso al empleo.",
+"f": "Real Decreto Legislativo 1/2013, art. 52",
+"v": 0
+},
+{
+"id": "ex-121",
+"t": "exG",
+"q": "Una impresora tarda 6 horas en imprimir 8.500 páginas. ¿Qué número de impresoras del mismo tipo se han de poner en marcha simultáneamente para imprimir 51.000 páginas en tres horas?",
+"o": [
+"10",
+"16",
+"12"
+],
+"c": 2,
+"e": "Cada impresora hace 8.500/6 páginas por hora; en 3 horas, 4.250. 51.000 ÷ 4.250 = 12.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-123",
+"t": "exG",
+"q": "Un deportista recorre 4.500 m en 10 minutos. ¿Cuántos km recorrerá en media hora?",
+"o": [
+"12.000 m",
+"13.500 m",
+"12.500 m"
+],
+"c": 1,
+"e": "Media hora son 3 tramos de 10 minutos: 4.500 × 3 = 13.500 m.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-124",
+"t": "exG",
+"q": "En las siguientes palabras hay tres que mantiene alguna clase de relación desde el punto de vista de su significado, y una que no. Averigüe cuál es la “palabra no relacionada” semánticamente con las demás.",
+"o": [
+"rodaballo",
+"jurel",
+"delfín"
+],
+"c": 2,
+"e": "El rodaballo y el jurel son peces; el delfín es un mamífero.",
+"f": "Razonamiento verbal",
+"v": 1
+},
+{
+"id": "ex-125",
+"t": "exG",
+"q": "Que palabra se ajusta mejor a flébil.",
+"o": [
+"lamentable",
+"amarillento",
+"feliz"
+],
+"c": 0,
+"e": "Flébil significa digno de ser llorado, lamentable.",
+"f": "Diccionario de la RAE",
+"v": 1
+},
+{
+"id": "ex-126",
+"t": "exG",
+"q": "Dada la relación numérica: 3 1 1 3 3 1 3 1 1 1 3 3 3 3 1 1 1 3 3 1 1 3 1 3 3 1 1 3 agrupándolos en bloques de cuatro, sin cambiar el orden de los números, que serie de letras resultaría sabiendo que: a=3131 b=3311 c=1313 d=1331 e=3113 f=1133",
+"o": [
+"e - a - c - b - f - a - e",
+"e - a - f - d - b - c - e",
+"e - a - f - b - d- c- e"
+],
+"c": 2,
+"e": "En bloques de cuatro: 3113 3131 1133 3311 1331 1313 3113 = e-a-f-b-d-c-e.",
+"f": "Razonamiento",
+"v": 1
+},
+{
+"id": "ex-127",
+"t": "exG",
+"q": "… es a IMAGEN como RADIO es a …",
+"o": [
+"Fotografía-Palabras",
+"Fotografía-Sonido",
+"Televisión-Sonido"
+],
+"c": 2,
+"e": "Televisión es a imagen como radio es a sonido.",
+"f": "Razonamiento verbal",
+"v": 1
+},
+{
+"id": "ex-128",
+"t": "exG",
+"q": "Elija la frase en la que no existen faltas de ortografía:",
+"o": [
+"Ay un restaurante más arriba.",
+"Sí te duele grita: ay.",
+"¡Ay una serpiente hay!"
+],
+"c": 1,
+"e": "«Ay» es interjección; «hay» es del verbo haber y «ahí» un adverbio de lugar.",
+"f": "Ortografía",
+"v": 1
+},
+{
+"id": "ex-129",
+"t": "exG",
+"q": "Determina cuál de las siguientes palabras no está correctamente escrita:",
+"o": [
+"boyo",
+"encéfalo",
+"desgravar"
+],
+"c": 0,
+"e": "Lo correcto es «bollo»; «encéfalo» y «desgravar» están bien escritas.",
+"f": "Ortografía",
+"v": 1
+},
+{
+"id": "ex-130",
+"t": "exG",
+"q": "Un panadero vende 80 barras de pan de centeno y 24 de trigo al día. Con las barras de centeno gana 0,10 euros y con las de trigo 0,08 euros. Si el panadero ingresa, el 25% de esa ganancia en su banco. ¿Cuánto dinero ingresará cada mes?",
+"o": [
+"74,40 euros",
+"70,40 euros",
+"64,80 euros"
+],
+"c": 0,
+"e": "Gana 8 + 1,92 = 9,92 € al día; el 25 % son 2,48 €; en 30 días, 74,40 €.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-131",
+"t": "exG",
+"q": "Determina que número continúa la siguiente serie: 1, 2, 100, 101, 16, 17, 40,",
+"o": [
+"51",
+"43",
+"41"
+],
+"c": 2,
+"e": "Los números van por parejas consecutivas: 1-2, 100-101, 16-17, 40-41.",
+"f": "Series",
+"v": 1
+},
+{
+"id": "ex-132",
+"t": "exG",
+"q": "Indica entre las siguientes palabras cuál es el antónimo de la palabra “liviano”:",
+"o": [
+"Ingrávido",
+"Pesado",
+"Ilimitado"
+],
+"c": 1,
+"e": "Lo contrario de liviano es pesado.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-133",
+"t": "exG",
+"q": "Indica entre las siguientes palabras cuál es el sinónimo de la palabra “provechoso”:",
+"o": [
+"escaso",
+"lampiño",
+"útil"
+],
+"c": 2,
+"e": "Provechoso equivale a útil.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-134",
+"t": "exG",
+"q": "¿Cuántos minutos son el 25% de una hora?",
+"o": [
+"13",
+"20",
+"15"
+],
+"c": 2,
+"e": "Una hora son 60 minutos; el 25 % son 15.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-135",
+"t": "exG",
+"q": "Señale el sinónimo de Lapso:",
+"o": [
+"Oblicuo",
+"Plácido",
+"Trecho"
+],
+"c": 2,
+"e": "Lapso es un trecho o espacio de tiempo.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-136",
+"t": "exG",
+"q": "Señale el sinónimo de Ladino:",
+"o": [
+"Rebelde",
+"Astuto",
+"Grato"
+],
+"c": 1,
+"e": "Ladino significa astuto, sagaz.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-137",
+"t": "exG",
+"q": "¿Qué número hay que sumar al 10 para que nos dé el triple del número que sumamos?",
+"o": [
+"6",
+"7",
+"5"
+],
+"c": 2,
+"e": "10 + 5 = 15, que es el triple de 5.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-138",
+"t": "exG",
+"q": "Un cuaderno vale 75 monedas de 5 céntimos y 3 de un céntimo. Si pago con un billete de 5 euros, ¿cuánto me devolverán?",
+"o": [
+"1,25 euros",
+"1,29 euros",
+"1,22 euros"
+],
+"c": 2,
+"e": "75 × 0,05 = 3,75 € más 0,03 € = 3,78 €; 5 − 3,78 = 1,22 €.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-139",
+"t": "exG",
+"q": "¿Qué numeración corresponde a la ficha discontinua?",
+"o": [
+"2/1",
+"2/2",
+"4/5"
+],
+"c": 0,
+"e": "Todas las fichas tienen un 1; las otras mitades siguen la serie 5, 6, 1, 2, 3, 4 en el sentido de las agujas del reloj.",
+"f": "Razonamiento",
+"v": 1,
+"img": "paquetes/img/ex-domino1.png"
+},
+{
+"id": "ex-140",
+"t": "exG",
+"q": "Los abuelos de Carmen y Victoria son los mismos. María es la madre de Carmen y es la hermana de Ramona. Ramona es la madre de Victoria. Carmen tiene un hermano, Javier. ¿Qué relación tiene éste con los padres de María?",
+"o": [
+"Hijo",
+"Nieto",
+"Hermano"
+],
+"c": 1,
+"e": "Javier es hijo de María, así que es nieto de los padres de María.",
+"f": "Razonamiento",
+"v": 1
+},
+{
+"id": "ex-141",
+"t": "exG",
+"q": "¿Qué números corresponden a las casillas vacías?",
+"o": [
+"2/1",
+"3/5",
+"2/2"
+],
+"c": 1,
+"e": "Arriba se repite 5, 4, 3 por columnas. Abajo, la tercera fila sube de 2 en 2: 1, 3, 5.",
+"f": "Razonamiento",
+"v": 1,
+"img": "paquetes/img/ex-domino2.png"
+},
+{
+"id": "ex-142",
+"t": "exG",
+"q": "El doble de un número más 10 es igual a 40. ¿Cuál es el número?",
+"o": [
+"15",
+"14",
+"20"
+],
+"c": 0,
+"e": "2x + 10 = 40, luego x = 15.",
+"f": "Cálculo",
+"v": 1
+},
+{
+"id": "ex-143",
+"t": "exG",
+"q": "FERNANDO tiene tantos hermanos como hermanas; sin embargo, una hermana tiene el doble de hermanos que de hermanas. ¿Cuántos chicos y chicas hay en la familia?",
+"o": [
+"3 chicos-3 chicas",
+"3 chicas-4 chicos",
+"Ninguna de ellas"
+],
+"c": 1,
+"e": "Si hay 4 chicos y 3 chicas, Fernando tiene 3 hermanos y 3 hermanas; cada chica, 4 hermanos y 2 hermanas.",
+"f": "Razonamiento",
+"v": 1
+},
+{
+"id": "ex-144",
+"t": "exG",
+"q": "¿Qué número continuaría la serie? 1, 2, 1, 4, 1, 6, 1,",
+"o": [
+"2",
+"8",
+"7"
+],
+"c": 1,
+"e": "Se intercalan unos con los pares 2, 4, 6, 8.",
+"f": "Series",
+"v": 1
+},
+{
+"id": "ex-145",
+"t": "exG",
+"q": "¿Qué palabra sería sinónimo de Avieso?",
+"o": [
+"Avispado",
+"Perverso",
+"Agrio"
+],
+"c": 1,
+"e": "Avieso significa malintencionado, perverso.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-146",
+"t": "exG",
+"q": "Complete las palabras con G o J, según corresponda. erónimo dice que el ne ocio de carrua es va en au e",
+"o": [
+"J-G-G-J",
+"J-G-J-G",
+"J-J-G-G"
+],
+"c": 1,
+"e": "Jerónimo, negocio, carruajes, auge: J-G-J-G.",
+"f": "Ortografía",
+"v": 1
+},
+{
+"id": "ex-147",
+"t": "exG",
+"q": "Indique la frase que, en su opinión, mejor exprese el significado del refrán. “No se debe vender la piel del oso antes de cazarlo”.",
+"o": [
+"Para los locos, las murallas son de papel.",
+"No se deben contar los pollitos antes de salir del cascarón.",
+"El agua más clara debe venir del fango."
+],
+"c": 1,
+"e": "Ambos refranes advierten de no dar por hecho un resultado antes de lograrlo.",
+"f": "Razonamiento verbal",
+"v": 1
+},
+{
+"id": "ex-148",
+"t": "exG",
+"q": "¿Qué palabra significa \"discurso o escrito violento\"?",
+"o": [
+"Diatriba",
+"Greguería",
+"Ironía"
+],
+"c": 0,
+"e": "Una diatriba es un discurso o escrito violento contra alguien.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-149",
+"t": "exG",
+"q": "Señalar el Antónimo de Raudo:",
+"o": [
+"Rápido",
+"Precipitado",
+"Lento"
+],
+"c": 2,
+"e": "Raudo significa rápido; su antónimo es lento.",
+"f": "Vocabulario",
+"v": 1
+},
+{
+"id": "ex-150",
+"t": "exD",
+"q": "En el servicio de Ayuda a Domicilio si la persona usuaria convive de forma estable con otras personas:",
+"o": [
+"Se debe mantener muy claro que el servicio cubre exclusivamente las necesidades de los titulares del servicio, salvo instrucciones reflejadas en el Proyecto de Intervención del Servicio.",
+"Se debe mantener muy claro que el servicio cubre exclusivamente las necesidades de los titulares del servicio.",
+"Se debe mantener muy claro que el servicio cubre exclusivamente las necesidades de los titulares del servicio, salvo comunicación por parte de la auxiliar."
+],
+"c": 0,
+"e": "El servicio cubre solo a las personas titulares, salvo lo que indique el Proyecto de Intervención.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 0
+},
+{
+"id": "ex-151",
+"t": "exD",
+"q": "En el supuesto de que una persona usuaria no se encuentre en su domicilio, en el momento de prestar el servicio.",
+"o": [
+"El/la auxiliar lo comunicará de forma inmediata a la coordinador/a de referencia quien iniciará gestiones telefónicas para localizar a la persona usuaria.",
+"El/la auxiliar lo comunicará de forma inmediata a la coordinador/a de referencia quien iniciará gestiones telefónicas para localizar a la persona usuaria. Además de ello, dejará constancia de su asistencia al domicilio mediante una nota informativa que depositará en el buzón, por debajo de la puerta o entregará en mano a algún vecino o conocido de la persona usuaria.",
+"El/la auxiliar dejará constancia de su asistencia al domicilio mediante una nota informativa que depositará en el buzón, por debajo de la puerta o entregará en mano a algún vecino o conocido de la persona usuaria."
+],
+"c": 1,
+"e": "La auxiliar avisa de inmediato a coordinación, espera indicaciones y deja constancia con una nota informativa.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 1
+},
+{
+"id": "ex-152",
+"t": "exF",
+"q": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, define discapacidad:",
+"o": [
+"Como una situación que resulta de la interacción entre las personas con deficiencias permanentes o temporales y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+"Como una situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+"Como una situación que resulta de la interacción entre las personas con deficiencias temporales y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás."
+],
+"c": 1,
+"e": "La ley habla de deficiencias previsiblemente permanentes en interacción con barreras.",
+"f": "Real Decreto Legislativo 1/2013, art. 2",
+"v": 0
+},
+{
+"id": "ex-153",
+"t": "exD",
+"q": "En aquellos casos en los que la persona usuaria precise acompañamiento para alguna gestión que implique desplazamiento en algún vehículo podrá:",
+"o": [
+"Desplazarse en su vehículo o en vehículos de familiar junto al auxiliar.",
+"Desplazarse en el vehículo del /la auxiliar.",
+"Desplazarse en su vehículo, en transporte público o en vehículos familiar y la auxiliar se trasladará por sus propios medios."
+],
+"c": 2,
+"e": "La persona usuaria va en su vehículo, transporte público o el de un familiar, y la auxiliar se desplaza por sus propios medios.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 0
+},
+{
+"id": "ex-154",
+"t": "exD",
+"q": "En aquellos casos en los que en la vivienda existan arreglos que sean propios de profesionales:",
+"o": [
+"Sí el usuario no tiene recursos personales para hacer frente a la situación, la auxiliar se encargará de dicho arreglo, sin necesidad de autorización por parte de coordinación.",
+"Se debe comunicar al usuario o familiar para que dé respuesta al desperfecto.",
+"Sí el usuario no tiene recursos personales para hacer frente a la situación, la auxiliar se encargará de dicho arreglo, previa autorización por parte de coordinación."
+],
+"c": 1,
+"e": "Los arreglos propios de profesionales se comunican a la persona usuaria o su familia para que los resuelvan.",
+"f": "Manual de bienvenida SAD (guía de actuación de la auxiliar)",
+"v": 0
+},
+{
+"id": "ex-155",
+"t": "exC",
+"q": "La situación de dependencia se clasifica en distintos grados, define el Grado I de dependencia, dependencia moderada:",
+"o": [
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria dos o tres veces al día, pero no quiere apoyo permanente de un cuidador o tiene necesidades de apoyo extenso para su autonomía personal.",
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día, y, por su pérdida total de autonomía física, mental, intelectual o sensorial, necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.",
+"Cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal."
+],
+"c": 2,
+"e": "Grado I (moderada): ayuda al menos una vez al día o apoyo intermitente o limitado.",
+"f": "Ley 39/2006 de dependencia, art. 26",
+"v": 0
+}
+],
+"tarjetas": [],
+"resumenes": []
+}
