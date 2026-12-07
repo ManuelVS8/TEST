@@ -2,8 +2,8 @@
   "paquetes": [
     {
       "id": "p2",
-      "nombre": "Paquete 2 · Temario común",
-      "descripcion": "Temario común: Constitución (Temas 1 a 5), Ley 39/2015 (Temas 7 a 9), protección de datos (Tema 16) y transparencia (Tema 18). Preguntas comprobadas con el texto consolidado del BOE.",
+      "nombre": "Paquete 2 · Temario común y Manual (II)",
+      "descripcion": "Constitución (Temas 1 a 5), Ley 39/2015 (Temas 7 a 9), protección de datos (Tema 16), transparencia (Tema 18) y la segunda parte del Manual de bienvenida (derechos de usuarios, personal, prevención y buenas prácticas). Cada respuesta indica su artículo o apartado.",
       "fecha": "2026-12-07",
       "archivo": "paquetes/p2.json"
     },
