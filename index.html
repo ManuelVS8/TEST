@@ -93,6 +93,7 @@ svg.i.s{width:17px;height:17px}
 .badge-n{min-width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--surface-2);color:var(--ink-2);flex:none}
 .tag{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;background:var(--surface-2);color:var(--ink-2);vertical-align:middle}
 .tag.new{background:var(--accent-soft);color:var(--accent)}
+.tag.ess{background:var(--accent-soft);color:var(--accent)}
 .tag.warn{background:var(--doubt-soft);color:var(--doubt)}
 .empty{text-align:center;padding:28px 12px;color:var(--ink-2)}
 .empty .t{color:var(--ink);font-weight:600;margin-bottom:4px}
@@ -363,6 +364,7 @@ const IC={
   flag:'<svg class="i s" viewBox="0 0 24 24"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg>',
   grid:'<svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
   plus:'<svg class="i s" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+  key:'<svg class="i" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.1 6.4 20l1.1-6.2L3 9.4l6.2-.9z"/></svg>',
   trash:'<svg class="i s" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>'
 };
 
@@ -483,6 +485,14 @@ function temaStats(tid){
   return {n:qs.length,seen,s,d,f,dom:qs.length?Math.round(s/qs.length*100):0};
 }
 
+const essQ=t=>poolQ().filter(q=>q.k&&(!t||q.t===t));
+const essOk=q=>QS[q.id]&&QS[q.id].l==='s';
+function essStats(t){const qs=essQ(t);const ok=qs.filter(essOk).length;return {n:qs.length,ok,seen:qs.filter(q=>QS[q.id]).length,pct:qs.length?Math.round(ok/qs.length*100):0}}
+function essPick(qs,n){ // primero falladas, luego sin ver, luego con duda; las dominadas al final
+  const rank=q=>{const st=QS[q.id];if(!st)return 1;if(st.l==='f'||st.l==='b')return 0;if(st.l==='d')return 2;return 3};
+  const arr=shuffle(qs.slice()).sort((a,b)=>rank(a)-rank(b));return n?arr.slice(0,n):arr;
+}
+
 /* ============ registro de respuestas ============ */
 function record(q,r){ // r: s (segura) d (con duda) f (fallo) b (en blanco)
   const st=QS[q.id]||(QS[q.id]={n:0,s:0,d:0,f:0,b:-1,du:0,l:''});
@@ -504,7 +514,7 @@ const penLabel=p=>p===0?'sin penalización':p===.5?'cada 2 fallos restan un acie
 /* ============ navegación (botón Atrás como migas de pan) ============ */
 let cur='inicio',curP=null,depth=0,pendingTab=null,leaving=false;
 const TABS=['inicio','estudiar','tarjetas','progreso'];
-const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
+const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',esencial:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
 const GUARD={test:()=>S.run&&S.i<S.run.length,sim:()=>!!SIM&&!SIM.done,fc:()=>FCS&&FCS.q.length>0};
 function render(s,p,anim=true){
   cur=s;curP=p??null;
@@ -616,6 +626,7 @@ V.estudiar=()=>{
   return `<p class="h1" style="margin-bottom:20px">Estudiar</p>
   <div class="list">
     <button class="mode" data-act="startRepaso"><span class="ic a">${IC.redo}</span><div><p class="t">Repaso de hoy</p><p class="s">Tus fallos y dudas, cuando toca repasarlos para no olvidarlos.</p><p class="meta">${due?pl(due,'pregunta pendiente','preguntas pendientes'):'Nada pendiente ahora mismo'}</p></div></button>
+    ${(()=>{const e=essStats();return e.n?`<button class="mode" data-act="go" data-arg="esencial"><span class="ic a">${IC.key}</span><div><p class="t">Lo esencial</p><p class="s">Lo básico de cada tema, lo que el tribunal da por hecho que sabes.</p><p class="meta">Dominas ${e.ok} de ${e.n}</p></div></button>`:''})()}
     <button class="mode" data-act="startRapido"><span class="ic a">${IC.bolt}</span><div><p class="t">Repaso rápido</p><p class="s">Un test corto, sin configurar nada, para un rato libre.</p><p class="meta">${cfg.quick} preguntas</p></div></button>
     <button class="mode" data-act="go" data-arg="temas"><span class="ic">${IC.book}</span><div><p class="t">Test por temas</p><p class="s">Elige uno o varios temas y cuántas preguntas quieres.</p><p class="meta">${pl(nt,'tema','temas')} · ${total.toLocaleString('es-ES')} preguntas</p></div></button>
     <button class="mode" data-act="simIntro"><span class="ic">${IC.clock}</span><div><p class="t">Simulacro de examen</p><p class="s">Como el día del examen: tiempo, sin ver soluciones hasta el final y nota.</p><p class="meta">${cfg.simN} preguntas · ${cfg.simMin} min · ${penLabel(cfg.pen)}</p></div></button>
@@ -627,6 +638,22 @@ V.estudiar=()=>{
     <button class="row" data-act="go" data-arg="importar"><span class="ic" style="color:var(--ink-2)">${IC.imp}</span><div class="grow"><p class="t">Importar preguntas de otra IA</p><p class="s">Copia las instrucciones, pídeselas a otra IA y pega el resultado.</p></div><span class="end">${IC.chev}</span></button>
   </div>`;
 };
+
+/* ---------- lo esencial ---------- */
+V.esencial=()=>{
+  const all=essStats();
+  const ts=actTemas().map(t=>({t,e:essStats(t.id)})).filter(x=>x.e.n);
+  const byPack={};for(const x of ts)(byPack[x.t.pack]||(byPack[x.t.pack]=[])).push(x);
+  const c=p=>p>=75?'var(--ok)':p>=50?'var(--doubt)':'var(--ko)';
+  return `${hdr('Lo esencial')}
+  <p class="muted small" style="margin:-8px 0 18px">Las preguntas que cualquier tribunal da por sabidas: definiciones, plazos, órganos y clasificaciones de cada tema. Primero, domina esto; después, los detalles.</p>
+  <div class="kpis"><div class="kpi"><p class="k">Dominadas</p><p class="v tab">${all.ok}<small style="font-size:15px;color:var(--ink-3)"> / ${all.n}</small></p><p class="d">Acertadas sin duda la última vez</p></div><div class="kpi"><p class="k">Progreso</p><p class="v tab">${all.pct}%</p><p class="d">${all.n-all.seen?pl(all.n-all.seen,'sin ver','sin ver'):'Ya las has visto todas'}</p></div></div>
+  <div class="btns" style="margin:4px 0 8px"><button class="btn pri full" data-act="essAll">${all.ok<all.n?'Test de lo que aún no dominas':'Repasar lo esencial'}</button></div>
+  <p class="hint" style="text-align:center;margin-bottom:6px">20 preguntas: primero las falladas y las que no has visto.</p>
+  ${Object.entries(byPack).map(([p,arr])=>`<p class="pack-h">${h(packName(p))}</p><div class="list">${arr.map(({t,e})=>`<button class="row" data-act="essTema" data-arg="${h(t.id)}"><div class="grow"><p class="t">${h(t.corto||t.nombre)}</p><p class="s">${e.ok} de ${e.n} dominadas</p></div><span class="end"><span class="mini"><b style="width:${e.pct}%;background:${e.seen?c(e.pct):'var(--line)'}"></b></span><span class="pct tab" style="color:${e.seen?c(e.pct):'var(--ink-3)'}">${e.seen?e.pct+'%':'—'}</span></span></button>`).join('')}</div>`).join('')}`;
+};
+A.essAll=()=>{const qs=essQ();if(!qs.length){toast('No hay preguntas esenciales activas');return}startTest('esencial',essPick(qs,20),'Lo esencial')};
+A.essTema=t=>{const qs=essQ(t);if(!qs.length){toast('Este tema no tiene preguntas esenciales');return}startTest('esencial',essPick(qs,0),'Lo esencial · '+temaName(t))};
 
 /* ---------- test por temas ---------- */
 V.temas=()=>{
@@ -692,6 +719,7 @@ A.startRapido=()=>{
   const pick=[],used=new Set();
   const take=arr=>{for(const q of arr){if(pick.length>=n)break;if(!used.has(q.id)){pick.push(q);used.add(q.id)}}};
   take(shuffle(dueQ()).slice(0,Math.ceil(n/2)));
+  take(shuffle(essQ().filter(q=>!QS[q.id]||QS[q.id].l==='f'||QS[q.id].l==='b')).slice(0,Math.ceil(n/4)));
   const weak=actTemas().map(t=>({t:t.id,st:temaStats(t.id)})).sort((a,b)=>a.st.dom-b.st.dom).slice(0,3).map(x=>x.t);
   take(shuffle(pool.filter(q=>weak.includes(q.t)&&(!QS[q.id]||QS[q.id].l!=='s'))).slice(0,Math.ceil(n/2)));
   take(shuffle(pool.filter(q=>!QS[q.id])));
@@ -706,7 +734,7 @@ V.test=()=>{
   if(!q.o.some(o=>FIJAS.test(o)))shuffle(S.perm);
   S.cIdx=S.perm.indexOf(q.c);
   return `<div class="qtop"><button class="icon-btn" data-act="back" aria-label="Salir del test">${IC.x}</button><div class="prog"><b style="width:${S.i/n*100}%"></b></div><span class="tab small muted">${S.i+1}/${n}</span></div>
-  <div class="qmeta"><span class="tema">${h(temaName(q.t))}${q.v===0?' · <span class="tag warn">Sin verificar</span>':''}</span><button class="doubt" id="doubtBtn" data-act="doubt">${IC.help}Dudo</button></div>
+  <div class="qmeta"><span class="tema">${h(temaName(q.t))}${q.k?' · <span class="tag ess">Esencial</span>':''}${q.v===0?' · <span class="tag warn">Sin verificar</span>':''}</span><button class="doubt" id="doubtBtn" data-act="doubt">${IC.help}Dudo</button></div>
   <p class="qtext">${h(q.q)}</p>
   ${q.img?`<img class="qimg" src="${h(q.img)}" alt="Imagen de la pregunta">`:''}
   <div id="opts">${S.perm.map((p,i)=>`<button class="opt" data-act="answer" data-arg="${i}"><span class="l">${'ABCDE'[i]}</span><span class="tx">${h(q.o[p])}</span></button>`).join('')}</div>
@@ -761,7 +789,7 @@ V.resultado=({T,res})=>{
   <div class="btns">
     ${T.f?`<button class="btn pri full" data-act="retryWrong">Repetir los fallos ahora</button>`:''}
     <button class="btn ${T.f?'sec':'pri'} full" data-act="home">Volver al inicio</button>
-    <button class="btn sec full" data-act="startRapido">Otro repaso rápido</button>
+    ${T.mode==='esencial'?`<button class="btn sec full" data-act="essAll">Otro test de lo esencial</button>`:`<button class="btn sec full" data-act="startRapido">Otro repaso rápido</button>`}
   </div>`;
 };
 function revItem(q,r,sel){
@@ -966,7 +994,7 @@ V.progreso=()=>{
   ${tests.length>=2?lineChart(tests.map(t=>Math.round(t.nota*10)/10),{min:0,max:10,ref:5,refLabel:'Aprobado',labels:[fmtDate(tests[0].ts),fmtDate(tests[tests.length-1].ts)]}):'<p class="hint">Haz al menos dos tests para ver tu evolución.</p>'}</div>
   <p class="sec-t">Por tema</p>${keys}
   <div class="list">${ts.map(t=>{const st=temaStats(t.id);const c=st.dom>=75?'var(--ok)':st.dom>=50?'var(--doubt)':'var(--ko)';const w=x=>st.n?x/st.n*100:0;return `<button class="trow" data-act="openTema" data-arg="${h(t.id)}"><div class="h"><span>${h(t.corto||t.nombre)}</span><span class="pct tab" style="color:${st.seen?c:'var(--ink-3)'}">${st.seen?st.dom+'%':'—'}</span></div><div class="stack"><b style="width:${w(st.s)}%;background:var(--ok)"></b><b style="width:${w(st.d)}%;background:var(--doubt)"></b><b style="width:${w(st.f)}%;background:var(--ko)"></b></div></button>`}).join('')||'<div class="empty"><p>Sin temas activos.</p></div>'}</div>
-  ${TESTS.length?`<p class="sec-t">Últimos tests</p><div class="list">${TESTS.slice(-8).reverse().map(t=>`<div class="row"><div class="grow"><p class="t">${{sim:'Simulacro',repaso:'Repaso',rapido:'Repaso rápido',temas:'Test por temas'}[t.mode]||'Test'}</p><p class="s">${fmtDate(t.ts)} · ${t.s+t.d} de ${t.n} correctas</p></div><span class="end pct tab" style="color:var(--ink)">${f1(t.nota)}</span></div>`).join('')}</div>`:''}`;
+  ${TESTS.length?`<p class="sec-t">Últimos tests</p><div class="list">${TESTS.slice(-8).reverse().map(t=>`<div class="row"><div class="grow"><p class="t">${{sim:'Simulacro',repaso:'Repaso',rapido:'Repaso rápido',temas:'Test por temas',esencial:'Lo esencial'}[t.mode]||'Test'}</p><p class="s">${fmtDate(t.ts)} · ${t.s+t.d} de ${t.n} correctas</p></div><span class="end pct tab" style="color:var(--ink)">${f1(t.nota)}</span></div>`).join('')}</div>`:''}`;
 };
 A.openTema=t=>go('tema',t);
 V.tema=t=>{
@@ -981,6 +1009,7 @@ V.tema=t=>{
   <div class="card" style="margin-bottom:12px"><div class="stack" style="height:8px"><b style="width:${w(st.s)}%;background:var(--ok)"></b><b style="width:${w(st.d)}%;background:var(--doubt)"></b><b style="width:${w(st.f)}%;background:var(--ko)"></b></div>
   <div class="split-l" style="margin:10px 0 0"><span><b>${st.s}</b> ${st.s===1?'segura':'seguras'}</span><span><b>${st.d}</b> con duda</span><span><b>${st.f}</b> ${st.f===1?'fallada':'falladas'}</span><span><b>${st.n-st.seen}</b> sin ver</span></div></div>
   <div class="kpi"><p class="k">Aciertos por día de estudio</p>${vals.length>=2?lineChart(vals,{min:0,max:100,labels:[fmtDate(new Date(days[0]+'T12:00:00')),fmtDate(new Date(days[days.length-1]+'T12:00:00'))]}):'<p class="hint">Estudia este tema en dos días distintos para ver su evolución.</p>'}</div>
+  ${(()=>{const e=essStats(t);return e.n?`<div class="list" style="margin-top:12px"><button class="row" data-act="essTema" data-arg="${h(t)}"><span class="ic" style="color:var(--accent)">${IC.key}</span><div class="grow"><p class="t">Lo esencial del tema</p><p class="s">Dominas ${e.ok} de ${e.n} preguntas imprescindibles</p></div><span class="end"><span class="mini"><b style="width:${e.pct}%;background:var(--accent)"></b></span>${IC.chev}</span></button></div>`:''})()}
   <div class="btns"><button class="btn pri full" data-act="testTema" data-arg="${h(t)}">Test de este tema</button>
   ${st.f?`<button class="btn sec full" data-act="wrongTema" data-arg="${h(t)}">Repasar sus fallos (${st.f})</button>`:''}
   ${DB.res[t]?`<button class="btn sec full" data-act="openRes" data-arg="${h(t)}">Ver resumen</button>`:''}</div>`;
