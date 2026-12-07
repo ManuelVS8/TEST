@@ -93,6 +93,13 @@ svg.i.s{width:17px;height:17px}
 .badge-n{min-width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--surface-2);color:var(--ink-2);flex:none}
 .tag{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;background:var(--surface-2);color:var(--ink-2);vertical-align:middle}
 .tag.new{background:var(--accent-soft);color:var(--accent)}
+.exbar{display:grid;grid-template-columns:1fr auto;gap:5px 10px;align-items:center;margin:0 0 12px;font-size:14px}
+.exbar .l{color:var(--ink-2);grid-column:1;grid-row:1}
+.exbar .v{grid-column:2;grid-row:1;text-align:right;color:var(--ink);font-weight:600}
+.exbar .b{grid-column:1/3;grid-row:2;height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden}.exbar .b b{display:block;height:100%;background:var(--accent);border-radius:4px}
+.extips{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.extips li{padding-left:14px;position:relative}.extips li:before{content:'';position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.extips b{color:var(--ink)}
 .tag.ess{background:var(--accent-soft);color:var(--accent)}
 .tag.warn{background:var(--doubt-soft);color:var(--doubt)}
 .empty{text-align:center;padding:28px 12px;color:var(--ink-2)}
@@ -365,6 +372,7 @@ const IC={
   grid:'<svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
   plus:'<svg class="i s" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   key:'<svg class="i" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.1 6.4 20l1.1-6.2L3 9.4l6.2-.9z"/></svg>',
+  exam:'<svg class="i" viewBox="0 0 24 24"><path d="M9 3h6a1 1 0 0 1 1 1v1H8V4a1 1 0 0 1 1-1z"/><path d="M8 5H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><path d="m8.5 13.5 2.2 2.2 4.8-4.8"/></svg>',
   trash:'<svg class="i s" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>'
 };
 
@@ -378,6 +386,7 @@ let QS=LS.get('qs',{});        // estado por pregunta
 let CS=LS.get('cs',{});        // estado por tarjeta
 let LOG=LS.get('log',{});      // {fecha:{tema:[n,s,d,f]}}
 let CLOG=LS.get('clog',{});    // {fecha:n tarjetas}
+let EXAT=LS.get('exat',[]);  // intentos del examen anterior completo
 let TESTS=LS.get('tests',[]);  // resultados de tests
 let HIST=LS.get('hist',[]);    // últimas respuestas
 let FLAG=LS.get('flag',[]);    // preguntas marcadas
@@ -514,7 +523,7 @@ const penLabel=p=>p===0?'sin penalización':p===.5?'cada 2 fallos restan un acie
 /* ============ navegación (botón Atrás como migas de pan) ============ */
 let cur='inicio',curP=null,depth=0,pendingTab=null,leaving=false;
 const TABS=['inicio','estudiar','tarjetas','progreso'];
-const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',esencial:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
+const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',esencial:'estudiar',examen:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
 const GUARD={test:()=>S.run&&S.i<S.run.length,sim:()=>!!SIM&&!SIM.done,fc:()=>FCS&&FCS.q.length>0};
 function render(s,p,anim=true){
   cur=s;curP=p??null;
@@ -627,6 +636,7 @@ V.estudiar=()=>{
   <div class="list">
     <button class="mode" data-act="startRepaso"><span class="ic a">${IC.redo}</span><div><p class="t">Repaso de hoy</p><p class="s">Tus fallos y dudas, cuando toca repasarlos para no olvidarlos.</p><p class="meta">${due?pl(due,'pregunta pendiente','preguntas pendientes'):'Nada pendiente ahora mismo'}</p></div></button>
     ${(()=>{const e=essStats();return e.n?`<button class="mode" data-act="go" data-arg="esencial"><span class="ic a">${IC.key}</span><div><p class="t">Lo esencial</p><p class="s">Lo básico de cada tema, lo que el tribunal da por hecho que sabes.</p><p class="meta">Dominas ${e.ok} de ${e.n}</p></div></button>`:''})()}
+    ${exQ().length?`<button class="mode" data-act="go" data-arg="examen"><span class="ic a">${IC.exam}</span><div><p class="t">Examen anterior</p><p class="s">Hazlo como el día del examen, mira qué nota habrías sacado y cómo pregunta este tribunal.</p><p class="meta">${EXAT.length?'Tu mejor nota: '+f2(Math.max(...EXAT.map(x=>x.pts)))+' de 15':exQ().length+' preguntas reales'}</p></div></button>`:''}
     <button class="mode" data-act="startRapido"><span class="ic a">${IC.bolt}</span><div><p class="t">Repaso rápido</p><p class="s">Un test corto, sin configurar nada, para un rato libre.</p><p class="meta">${cfg.quick} preguntas</p></div></button>
     <button class="mode" data-act="go" data-arg="temas"><span class="ic">${IC.book}</span><div><p class="t">Test por temas</p><p class="s">Elige uno o varios temas y cuántas preguntas quieres.</p><p class="meta">${pl(nt,'tema','temas')} · ${total.toLocaleString('es-ES')} preguntas</p></div></button>
     <button class="mode" data-act="simIntro"><span class="ic">${IC.clock}</span><div><p class="t">Simulacro de examen</p><p class="s">Como el día del examen: tiempo, sin ver soluciones hasta el final y nota.</p><p class="meta">${cfg.simN} preguntas · ${cfg.simMin} min · ${penLabel(cfg.pen)}</p></div></button>
@@ -638,6 +648,81 @@ V.estudiar=()=>{
     <button class="row" data-act="go" data-arg="importar"><span class="ic" style="color:var(--ink-2)">${IC.imp}</span><div class="grow"><p class="t">Importar preguntas de otra IA</p><p class="s">Copia las instrucciones, pídeselas a otra IA y pega el resultado.</p></div><span class="end">${IC.chev}</span></button>
   </div>`;
 };
+
+/* ---------- examen anterior ---------- */
+const EXP='ex';
+const f2=x=>(Math.floor(x*100+1e-9)/100).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
+const exQ=()=>DB.qList.filter(q=>q.pack===EXP&&!FLAG.includes(q.id));
+const EXDONDE={exA:['Paquete 2: Constitución, Ley 39/2015, protección de datos y transparencia.','Falta el Estatuto de Autonomía y la Ley 12/2007 de igualdad.'],
+  exB:['Paquete 1: convenio y Manual. Paquete 2: Manual (II).','Faltan los estatutos de COMUJESA y la Ley 31/1995.'],
+  exC:[null,'Falta la Ley 9/2016 de Servicios Sociales de Andalucía y la Ley 39/2006 de Dependencia.'],
+  exD:['Paquete 1: Orden del SAD, Reglamento y Manual. Paquete 2: Manual (II).',''],
+  exE:[null,'Faltan las normas de mayores, familia, rentas mínimas y apoyo a las personas con discapacidad.'],
+  exF:[null,'Faltan la Ley 12/2007 de igualdad y la Ley 13/2007 de violencia de género de Andalucía.'],
+  exG:['Solo se mejoran practicando: este examen trae 28.','']};
+function exTemaStats(t){const qs=exQ().filter(q=>q.t===t);let s=0,f=0,seen=0;for(const q of qs){const st=QS[q.id];if(!st)continue;seen++;if(st.l==='s')s++;else if(st.l!=='d')f++}return {n:qs.length,s,f,seen,pct:qs.length?Math.round(s/qs.length*100):0}}
+V.examen=()=>{
+  const qs=exQ();if(!qs.length)return hdr('Examen anterior')+'<div class="empty"><p>El examen no está cargado. Conéctate a internet.</p></div>';
+  const ts=DB.temaList.filter(t=>t.pack===EXP&&qs.some(q=>q.t===t.id));
+  const n=qs.length,unv=qs.filter(q=>q.v===0).length;
+  const best=EXAT.length?Math.max(...EXAT.map(x=>x.pts)):null,last=EXAT[EXAT.length-1];
+  const cnt=t=>qs.filter(q=>q.t===t).length;
+  const sinPaq=ts.filter(t=>EXDONDE[t.id]&&!EXDONDE[t.id][0]).reduce((a,t)=>a+cnt(t.id),0);
+  const AMB=/^\s*(ambas|[a-c] y [a-c] son)/i,NIN=/^\s*ninguna/i;
+  const FX=qs.filter(q=>q.o.some(o=>AMB.test(o))),FXok=FX.filter(q=>AMB.test(q.o[q.c])).length;
+  const NX=qs.filter(q=>q.o.some(o=>NIN.test(o))),NXok=NX.filter(q=>NIN.test(q.o[q.c])).length;
+  const fails=qs.filter(q=>QS[q.id]&&['f','b'].includes(QS[q.id].l)).length;
+  const c=p=>p>=75?'var(--ok)':p>=50?'var(--doubt)':'var(--ko)';
+  return `${hdr('Examen anterior')}
+  <p class="muted small" style="margin:-8px 0 18px">Las ${n} preguntas del examen de coordinador/a. Úsalo para saber qué nota habrías sacado, ver cómo pregunta este tribunal y no fallar las preguntas que pueden repetirse.</p>
+  <div class="card ex-hero"><p class="t" style="font-weight:600;font-size:17px">Hazlo como el día del examen</p>
+  <p class="small muted" style="margin-top:4px">En el orden original, 120 minutos y con las reglas de las bases: cada 3 fallos anulan un acierto, nota sobre 15 y aprobado con 7,5.</p>
+  ${EXAT.length?`<div class="kpis" style="margin:14px 0 4px"><div class="kpi"><p class="k">Última nota</p><p class="v tab" style="color:${last.pts>=7.5?'var(--ok)':'var(--ko)'}">${f2(last.pts)}<small style="font-size:15px;color:var(--ink-3)"> /15</small></p><p class="d">${last.pts>=7.5?'Aprobado':'No llega al 7,5'}</p></div><div class="kpi"><p class="k">Mejor nota</p><p class="v tab">${f2(best)}</p><p class="d">${pl(EXAT.length,'intento','intentos')}</p></div></div>
+  ${EXAT.length>=2?lineChart(EXAT.slice(-10).map(x=>Math.round(x.pts*10)/10),{min:0,max:15,ref:7.5,refLabel:'Aprobado',labels:[fmtDate(EXAT.slice(-10)[0].ts),fmtDate(EXAT[EXAT.length-1].ts)]}):''}`:''}
+  <button class="btn pri full" style="margin-top:14px" data-act="exStart">${EXAT.length?'Repetir el examen':'Empezar el examen'}</button></div>
+  <p class="sec-t">Practica por bloques</p>
+  <p class="hint" style="margin:-4px 0 10px">Con la solución y la explicación de cada pregunta al momento.</p>
+  <div class="list">${ts.map(t=>{const e=exTemaStats(t.id);return `<button class="row" data-act="exTema" data-arg="${h(t.id)}"><div class="grow"><p class="t">${h(t.corto||t.nombre)}</p><p class="s">${pl(e.n,'pregunta','preguntas')} · ${e.s} ${e.s===1?'segura':'seguras'}${e.f?' · '+pl(e.f,'fallada','falladas'):''}</p></div><span class="end"><span class="mini"><b style="width:${e.pct}%;background:${e.seen?c(e.pct):'var(--line)'}"></b></span>${IC.chev}</span></button>`}).join('')}</div>
+  ${fails?`<div class="btns"><button class="btn sec full" data-act="exFails">Repasar lo que fallaste del examen (${fails})</button></div>`:''}
+  <p class="sec-t">Cómo pregunta este tribunal</p>
+  <div class="card"><p class="small muted" style="margin-bottom:12px">Peso de cada bloque en el examen</p>
+  ${ts.map(t=>{const k=cnt(t.id);return `<div class="exbar"><span class="l">${h(t.corto||t.nombre)}</span><span class="b"><b style="width:${k/n*100}%"></b></span><span class="v tab">${Math.round(k/n*100)}%</span></div>`}).join('')}
+  <ul class="extips">
+    <li><b>${Math.round(cnt('exD')/n*100)} % del examen es Ayuda a Domicilio pura:</b> la Orden, el Reglamento y el día a día del servicio (altas, suspensiones, qué puede hacer la auxiliar). Es el bloque que más puntúa.</li>
+    <li><b>Las psicotécnicas son ${cnt('exG')} preguntas</b>, casi una de cada cinco. Se preparan igual que el resto: practicando.</li>
+    ${FX.length?`<li><b>«Ambas son correctas» (o «a y b»):</b> aparece en ${FX.length} preguntas y es la buena en ${FXok}${NX.length?`; «Ninguna es correcta» aparece en ${NX.length} y ${NXok?'es la buena en '+NXok:'no fue la buena ninguna vez'}`:''}. Cuando las dos primeras te parezcan ciertas, no dudes en marcarla. Ojo: son respuestas razonadas, no la plantilla oficial.</li>`:''}
+    <li><b>Casos prácticos tipo «Si la auxiliar…» o «Cuando un usuario…»:</b> no basta con la ley. Te piden qué hace la coordinación, así que el Manual pesa mucho.</li>
+    <li><b>Con 3 opciones y −1/3 por fallo, contestar compensa</b> si puedes descartar una opción. En blanco, solo si no tienes ni idea.</li>
+  </ul></div>
+  <p class="sec-t">Dónde estudiar cada bloque</p>
+  <div class="list">${ts.map(t=>{const d=EXDONDE[t.id]||['',''];return `<div class="row" style="cursor:default"><div class="grow"><p class="t">${h(t.corto||t.nombre)} <span class="small muted">· ${cnt(t.id)}</span></p>${d[0]?`<p class="s">${h(d[0])}</p>`:''}${d[1]?`<p class="s" style="color:${d[0]?'var(--ink-3)':'var(--ko)'}">${h(d[1])}</p>`:''}</div></div>`}).join('')}</div>
+  ${sinPaq?`<p class="hint" style="margin-top:10px">${sinPaq} preguntas del examen (${Math.round(sinPaq/n*100)} %) son de bloques que aún no tienen paquete propio. De momento, estúdialas aquí.</p>`:''}
+  ${unv?`<p class="hint" style="margin-top:6px">No hay plantilla oficial de respuestas: ${unv} de ${n} respuestas están razonadas pero sin confirmar. Si ves una mal, márcala.</p>`:''}`;
+};
+A.exStart=()=>{
+  const qs=exQ();
+  ask('Examen anterior',`<p>${qs.length} preguntas en el orden original, 120 minutos.</p><p style="margin-top:8px">Cada 3 fallos anulan un acierto. Nota sobre 15; se aprueba con 7,5.</p><p style="margin-top:8px">No verás las soluciones hasta el final. Puedes dejar preguntas en blanco y volver a ellas.</p>`,'Empezar',()=>{
+    SIM={ex:true,qs,ans:qs.map(()=>null),perm:qs.map(q=>{const p=q.o.map((_,i)=>i);if(!q.o.some(o=>FIJAS.test(o)))shuffle(p);return p}),i:0,end:Date.now()+120*60000,start:Date.now(),done:false};
+    go('sim');
+  },{html:true});
+};
+A.exTema=t=>{const qs=exQ().filter(q=>q.t===t);startTest('examen',qs,'Examen anterior · '+temaName(t))};
+A.exFails=()=>{const qs=exQ().filter(q=>QS[q.id]&&['f','b'].includes(QS[q.id].l));startTest('examen',qs,'Fallos del examen anterior')};
+function exRes(T,res,bad,mm,ss){
+  const w=x=>x/T.n*100+'%';const ok=T.pts>=7.5;
+  const prev=EXAT.length>=2?EXAT[EXAT.length-2].pts:null;
+  const ts=Object.keys(T.byT).map(t=>({t,a:T.byT[t]})).sort((x,y)=>(x.a[0]/(x.a[0]+x.a[1]+x.a[2]))-(y.a[0]/(y.a[0]+y.a[1]+y.a[2])));
+  const need=ok?0:Math.ceil((7.5/15*T.n)+T.f/3-T.s);
+  return `<div class="res"><p class="muted" style="font-size:14px;margin-bottom:8px">Examen anterior · con las reglas de las bases</p>
+  <p class="score tab" style="color:${ok?'var(--ok)':'var(--ko)'}">${f2(T.pts)}<small> /15</small></p>
+  <p class="sub">${ok?'En la convocatoria anterior habrías aprobado esta fase.':'Te habría faltado para el 7,5'+(need===1?': un acierto más sin fallar más.':need>1?': unos '+need+' aciertos más sin fallar más.':'.')}${prev!=null?' '+(T.pts>prev?'Mejoras '+f2(T.pts-prev)+' puntos respecto al intento anterior.':T.pts<prev?'Bajas '+f2(prev-T.pts)+' puntos respecto al intento anterior.':'Igual que la vez anterior.'):''}</p>
+  <p class="sub small">${T.s} aciertos · ${T.f} fallos (restan ${f1(T.f/3)}) · ${T.b} en blanco · ${mm} min ${ss} s</p></div>
+  <div class="split"><b style="width:${w(T.s)};background:var(--ok)"></b><b style="width:${w(T.f)};background:var(--ko)"></b><b style="width:${w(T.b)};background:var(--ink-3)"></b></div>
+  <p class="sec-t">Por bloques, de peor a mejor</p>
+  <div class="list">${ts.map(({t,a})=>{const n=a[0]+a[1]+a[2],p=Math.round(a[0]/n*100);const c=p>=75?'var(--ok)':p>=50?'var(--doubt)':'var(--ko)';return `<button class="row" data-act="exTema" data-arg="${h(t)}"><div class="grow"><p class="t">${h(temaName(t))}</p><p class="s">${a[0]} de ${n} · ${a[1]} ${a[1]===1?'fallo':'fallos'}${a[2]?' · '+a[2]+' en blanco':''}</p></div><span class="end"><span class="pct tab" style="color:${c}">${p}%</span>${IC.chev}</span></button>`}).join('')}</div>
+  ${bad.length?`<p class="sec-t">Revisa tus fallos y preguntas en blanco</p><div class="list">${bad.map(x=>revItem(x.q,x.r,x.sel)).join('')}</div><p class="hint">Todas pasan a tu repaso de hoy.</p>`:''}
+  <div class="btns"><button class="btn pri full" data-act="home">Volver al inicio</button></div>`;
+}
 
 /* ---------- lo esencial ---------- */
 V.esencial=()=>{
@@ -734,7 +819,7 @@ V.test=()=>{
   if(!q.o.some(o=>FIJAS.test(o)))shuffle(S.perm);
   S.cIdx=S.perm.indexOf(q.c);
   return `<div class="qtop"><button class="icon-btn" data-act="back" aria-label="Salir del test">${IC.x}</button><div class="prog"><b style="width:${S.i/n*100}%"></b></div><span class="tab small muted">${S.i+1}/${n}</span></div>
-  <div class="qmeta"><span class="tema">${h(temaName(q.t))}${q.k?' · <span class="tag ess">Esencial</span>':''}${q.v===0?' · <span class="tag warn">Sin verificar</span>':''}</span><button class="doubt" id="doubtBtn" data-act="doubt">${IC.help}Dudo</button></div>
+  <div class="qmeta"><span class="tema">${h(temaName(q.t))}${q.k?' · <span class="tag ess">Esencial</span>':''}${q.pack===EXP&&S.mode!=='examen'?' · <span class="tag ess">Examen anterior</span>':''}${q.v===0?' · <span class="tag warn">Sin verificar</span>':''}</span><button class="doubt" id="doubtBtn" data-act="doubt">${IC.help}Dudo</button></div>
   <p class="qtext">${h(q.q)}</p>
   ${q.img?`<img class="qimg" src="${h(q.img)}" alt="Imagen de la pregunta">`:''}
   <div id="opts">${S.perm.map((p,i)=>`<button class="opt" data-act="answer" data-arg="${i}"><span class="l">${'ABCDE'[i]}</span><span class="tx">${h(q.o[p])}</span></button>`).join('')}</div>
@@ -848,8 +933,14 @@ function simFinish(){
   SIM.qs.forEach((q,i)=>{const a=SIM.ans[i];const r=a==null?'b':a===q.c?'s':'f';if(r==='s')s++;else if(r==='f')f++;else b++;record(q,r);res.push({id:q.id,r,sel:a})});
   const nota=notaDe(s,0,f,b);
   const T={ts:Date.now(),mode:'sim',n:SIM.qs.length,s,d:0,f,b,nota,pen:cfg.pen,secs:Math.round((Math.min(Date.now(),SIM.end)-SIM.start)/1000)};
+  if(SIM.ex){
+    T.ex=true;T.pen=1/3;T.nota=notaDe(s,0,f,b);
+    T.pts=Math.max(0,(s-f/3)/T.n*15);
+    const byT={};res.forEach(x=>{const t=DB.q[x.id].t;const a=byT[t]||(byT[t]=[0,0,0]);a[x.r==='s'?0:x.r==='f'?1:2]++});T.byT=byT;
+    EXAT.push({ts:T.ts,s,f,b,n:T.n,pts:T.pts,secs:T.secs,byT});LS.set('exat',EXAT);
+  }
   TESTS.push(T);LS.set('tests',TESTS);
-  snd(nota>=5?'win':'done');buzz([20,40,20]);
+  snd((T.ex?T.pts>=7.5:nota>=5)?'win':'done');buzz([20,40,20]);
   SIM=null;
   history.replaceState({s:'simres',p:{T,res},d:depth},'');render('simres',{T,res});
 }
@@ -857,6 +948,7 @@ V.simres=({T,res})=>{
   const w=x=>x/T.n*100+'%';
   const bad=res.filter(x=>x.r!=='s').map(x=>({...x,q:DB.q[x.id]})).filter(x=>x.q);
   const mm=Math.floor(T.secs/60),ss=T.secs%60;
+  if(T.ex)return exRes(T,res,bad,mm,ss);
   return `<div class="res"><p class="muted" style="font-size:14px;margin-bottom:8px">Simulacro · ${penLabel(T.pen)}</p>
   <p class="score tab">${f1(T.nota)}<small> /10</small></p><p class="sub">${T.s} correctas de ${T.n} · ${mm} min ${ss} s</p></div>
   <div class="split"><b style="width:${w(T.s)};background:var(--ok)"></b><b style="width:${w(T.f)};background:var(--ko)"></b><b style="width:${w(T.b)};background:var(--ink-3)"></b></div>
@@ -994,7 +1086,7 @@ V.progreso=()=>{
   ${tests.length>=2?lineChart(tests.map(t=>Math.round(t.nota*10)/10),{min:0,max:10,ref:5,refLabel:'Aprobado',labels:[fmtDate(tests[0].ts),fmtDate(tests[tests.length-1].ts)]}):'<p class="hint">Haz al menos dos tests para ver tu evolución.</p>'}</div>
   <p class="sec-t">Por tema</p>${keys}
   <div class="list">${ts.map(t=>{const st=temaStats(t.id);const c=st.dom>=75?'var(--ok)':st.dom>=50?'var(--doubt)':'var(--ko)';const w=x=>st.n?x/st.n*100:0;return `<button class="trow" data-act="openTema" data-arg="${h(t.id)}"><div class="h"><span>${h(t.corto||t.nombre)}</span><span class="pct tab" style="color:${st.seen?c:'var(--ink-3)'}">${st.seen?st.dom+'%':'—'}</span></div><div class="stack"><b style="width:${w(st.s)}%;background:var(--ok)"></b><b style="width:${w(st.d)}%;background:var(--doubt)"></b><b style="width:${w(st.f)}%;background:var(--ko)"></b></div></button>`}).join('')||'<div class="empty"><p>Sin temas activos.</p></div>'}</div>
-  ${TESTS.length?`<p class="sec-t">Últimos tests</p><div class="list">${TESTS.slice(-8).reverse().map(t=>`<div class="row"><div class="grow"><p class="t">${{sim:'Simulacro',repaso:'Repaso',rapido:'Repaso rápido',temas:'Test por temas',esencial:'Lo esencial'}[t.mode]||'Test'}</p><p class="s">${fmtDate(t.ts)} · ${t.s+t.d} de ${t.n} correctas</p></div><span class="end pct tab" style="color:var(--ink)">${f1(t.nota)}</span></div>`).join('')}</div>`:''}`;
+  ${TESTS.length?`<p class="sec-t">Últimos tests</p><div class="list">${TESTS.slice(-8).reverse().map(t=>`<div class="row"><div class="grow"><p class="t">${{sim:t.ex?'Examen anterior':'Simulacro',examen:'Examen anterior · práctica',repaso:'Repaso',rapido:'Repaso rápido',temas:'Test por temas',esencial:'Lo esencial'}[t.mode]||'Test'}</p><p class="s">${fmtDate(t.ts)} · ${t.s+t.d} de ${t.n} correctas</p></div><span class="end pct tab" style="color:var(--ink)">${f1(t.nota)}</span></div>`).join('')}</div>`:''}`;
 };
 A.openTema=t=>go('tema',t);
 V.tema=t=>{
@@ -1168,8 +1260,8 @@ A.setSeg=(arg,el)=>{
 };
 A.togCfg=(k,el)=>{cfg[k]=!cfg[k];saveCfg();el.classList.toggle('on',cfg[k]);el.setAttribute('aria-checked',cfg[k]);if(k==='sound'&&cfg.sound)snd('ok');if(k==='vib')buzz(20)};
 A.resetAll=()=>ask('Borrar mi progreso','Se borrarán tus respuestas, repasos, estadísticas y el avance de tus tarjetas. No se puede deshacer. Si quieres, guarda antes una copia.','Borrar todo',()=>{
-  ['qs','cs','log','clog','tests','hist','newToday'].forEach(k=>LS.del(k));
-  QS={};CS={};LOG={};CLOG={};TESTS=[];HIST=[];toast('Progreso borrado');render('ajustes',null,false);
+  ['qs','cs','log','clog','tests','hist','newToday','exat'].forEach(k=>LS.del(k));
+  QS={};CS={};LOG={};CLOG={};TESTS=[];HIST=[];EXAT=[];toast('Progreso borrado');render('ajustes',null,false);
 },{danger:true});
 
 /* copia de seguridad */
