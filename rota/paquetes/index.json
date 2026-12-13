@@ -1,0 +1,11 @@
+{
+  "paquetes": [
+    {
+      "id": "r1",
+      "nombre": "Paquete 1 · Constitución, procedimiento y datos",
+      "descripcion": "Constitución, Ley 39/2015 y protección de datos (LO 3/2018): materias comunes del Bloque I. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-13",
+      "archivo": "paquetes/r1.json"
+    }
+  ]
+}
