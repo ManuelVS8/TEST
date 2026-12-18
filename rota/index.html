@@ -526,7 +526,7 @@ const penLabel=p=>p===0?'sin penalización':p===.5?'cada 2 fallos restan un acie
 /* ============ navegación (botón Atrás como migas de pan) ============ */
 let cur='inicio',curP=null,depth=0,pendingTab=null,leaving=false;
 const TABS=['inicio','estudiar','tarjetas','progreso'];
-const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',esencial:'estudiar',examen:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
+const TABOF={inicio:'inicio',ajustes:'inicio',marcadas:'inicio',diag:'inicio',estudiar:'estudiar',esencial:'estudiar',temario:'estudiar',examen:'estudiar',temas:'estudiar',paquetes:'estudiar',importar:'estudiar',resumenes:'estudiar',resumen:'estudiar',resultado:'estudiar',simres:'estudiar',tarjetas:'tarjetas',miscartas:'tarjetas',nuevacarta:'tarjetas',progreso:'progreso',tema:'progreso'};
 const GUARD={test:()=>S.run&&S.i<S.run.length,sim:()=>!!SIM&&!SIM.done,fc:()=>FCS&&FCS.q.length>0};
 function render(s,p,anim=true){
   cur=s;curP=p??null;
@@ -643,6 +643,7 @@ V.estudiar=()=>{
     <button class="mode" data-act="startRapido"><span class="ic a">${IC.bolt}</span><div><p class="t">Repaso rápido</p><p class="s">Un test corto, sin configurar nada, para un rato libre.</p><p class="meta">${cfg.quick} preguntas</p></div></button>
     <button class="mode" data-act="go" data-arg="temas"><span class="ic">${IC.book}</span><div><p class="t">Test por temas</p><p class="s">Elige uno o varios temas y cuántas preguntas quieres.</p><p class="meta">${pl(nt,'tema','temas')} · ${total.toLocaleString('es-ES')} preguntas</p></div></button>
     <button class="mode" data-act="simIntro"><span class="ic">${IC.clock}</span><div><p class="t">Simulacro de examen</p><p class="s">Como el día del examen: tiempo, sin ver soluciones hasta el final y nota.</p><p class="meta">${cfg.simN} preguntas · ${cfg.simMin} min · ${penLabel(cfg.pen)}</p></div></button>
+    <button class="mode" data-act="go" data-arg="temario"><span class="ic">${IC.list||IC.doc}</span><div><p class="t">Temario</p><p class="s">Los 60 temas de la plaza y cuáles tienen ya preguntas.</p></div></button>
     <button class="mode" data-act="go" data-arg="resumenes"><span class="ic">${IC.doc}</span><div><p class="t">Resúmenes</p><p class="s">Los conceptos clave de cada tema.</p></div></button>
   </div>
   <p class="sec-t">Preguntas</p>
@@ -728,6 +729,25 @@ function exRes(T,res,bad,mm,ss){
 }
 
 /* ---------- lo esencial ---------- */
+
+const TEM1=['La Constitución de 1978','Órganos constitucionales','Derechos y deberes fundamentales','Organización territorial del Estado','Estatuto de Autonomía para Andalucía','Fuentes del Derecho Administrativo','El acto administrativo','Procedimiento común (I)','Procedimiento común (II)','Ley 40/2015 de Régimen Jurídico','Régimen local y autonomía local','El municipio y las ordenanzas','La provincia','La Unión Europea','Personal de las Entidades Locales','Igualdad: conceptos generales','Normativa sobre igualdad','Transparencia y gobierno abierto','Prevención de riesgos laborales','Protección de datos'];
+const TEM2=['Servicios Sociales en España','Ley 9/2016 de Servicios Sociales (I)','Ley 9/2016 (II): ciudadanía y sistema público','Ley 9/2016 (III): Sistema Público de Andalucía','Intervención, PRISO y CoheSSiona','Seguridad Social y prestaciones','Pensiones no contributivas','Ética e intervención social','Técnicas e instrumentos del Trabajo Social','Sistema de Información de Usuarios','Trabajo en equipo e interdisciplinariedad','Liderazgo y supervisión','Conceptos básicos del Trabajo Social','Exclusión social y pobreza','Ingreso mínimo vital (Ley 19/2021)','Renta Mínima de Inserción (I)','Renta Mínima de Inserción (II)','Ley 39/2006 de Dependencia (I)','Ley 39/2006 de Dependencia (II)','Dependencia: valoración y financiación','Ayuda a Domicilio en Rota','Ayudas de emergencia social de Rota','Ayudas de vivienda de Rota','Ayudas económicas familiares de Rota','Residencia Municipal de Ancianos','Plan municipal de drogas de Rota','LO 8/2021 de protección a la infancia','La familia','Infancia y adolescencia (I)','Infancia y adolescencia (II): Decreto 100/2022','Violencia: concepto y tipología','Personas mayores','Discapacidad (I)','Discapacidad (II): Ley 4/2017','Minorías étnicas','Voluntariado y acción social','Procesos migratorios','Concierto social (Decreto 41/2018)','Drogas y otras adicciones','Investigación e innovación en servicios sociales'];
+const TMAP={b1:{1:['p2t01'],2:['r2a','r2b'],3:['p2t01'],4:['p2t02'],6:['p2t02'],7:['p2t07','p2t08'],8:['p2t07'],9:['p2t08'],20:['p2t16']},b2:{}};
+V.temario=()=>{
+  const row=(n,txt,ids)=>{
+    const ok=ids&&ids.some(id=>DB.temaList.some(t=>t.id===id));
+    const nq=ok?DB.qList.filter(q=>ids.includes(q.t)&&!FLAG.includes(q.id)).length:0;
+    return ok&&nq?`<button class="row" data-act="openTema" data-arg="${h(ids.find(id=>DB.temaList.some(t=>t.id===id)))}"><div class="grow"><p class="t">${n}. ${h(txt)}</p></div><span class="end"><span class="tag new">${nq} preg.</span>${IC.chev}</span></button>`
+    :`<div class="row"><div class="grow"><p class="t" style="color:var(--ink-3)">${n}. ${h(txt)}</p></div><span class="end small muted">Pendiente</span></div>`};
+  const has=(m)=>Object.keys(m).filter(k=>m[k].some(id=>DB.temaList.some(t=>t.id===id))).length;
+  const n1=has(TMAP.b1),n2=has(TMAP.b2);
+  return `${hdr('Temario')}
+  <div class="banner accent"><div class="grow"><p class="t">${n1+n2} de 60 temas con preguntas</p><p class="s">Dos ejercicios escritos: un tema de cada bloque (3 h) y dos supuestos prácticos (3 h). Se necesita un 6 en cada uno.</p></div></div>
+  <p class="sec-t">Bloque I · Materias comunes (${n1}/20)</p>
+  <div class="list">${TEM1.map((x,i)=>row(i+1,x,TMAP.b1[i+1])).join('')}</div>
+  <p class="sec-t">Bloque II · Materias específicas (${n2}/40)</p>
+  <div class="list">${TEM2.map((x,i)=>row(i+1,x,TMAP.b2[i+1])).join('')}</div>`;
+};
 V.esencial=()=>{
   const all=essStats();
   const ts=actTemas().map(t=>({t,e:essStats(t.id)})).filter(x=>x.e.n);

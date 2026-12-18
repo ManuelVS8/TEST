@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r2",
+      "nombre": "Paquete 2 · Órganos constitucionales",
+      "descripcion": "Corona, Cortes Generales, Gobierno, Poder Judicial, Tribunal de Cuentas y Defensor del Pueblo (Tema 2 del Bloque I). Cada respuesta indica su artículo.",
+      "fecha": "2026-12-18",
+      "archivo": "paquetes/r2.json"
+    },
+    {
       "id": "r1",
       "nombre": "Paquete 1 · Constitución, procedimiento y datos",
       "descripcion": "Constitución, Ley 39/2015 y protección de datos (LO 3/2018): materias comunes del Bloque I. Cada respuesta indica su artículo.",
