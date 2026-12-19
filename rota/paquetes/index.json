@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r3",
+      "nombre": "Paquete 3 · Código Deontológico",
+      "descripcion": "Código Deontológico del Trabajo Social (texto de 2026, en vigor desde el 1 de enero de 2027, que deroga el de 2012). Cada respuesta indica su artículo.",
+      "fecha": "2026-12-19",
+      "archivo": "paquetes/r3.json"
+    },
+    {
       "id": "r2",
       "nombre": "Paquete 2 · Órganos constitucionales",
       "descripcion": "Corona, Cortes Generales, Gobierno, Poder Judicial, Tribunal de Cuentas y Defensor del Pueblo (Tema 2 del Bloque I). Cada respuesta indica su artículo.",
