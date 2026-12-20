@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r4",
+      "nombre": "Paquete 4 · Ley de Servicios Sociales de Andalucía y CoheSSiona",
+      "descripcion": "Ley 9/2016 (título preliminar, títulos I y II, proceso de intervención) y Decreto 58/2022 (CoheSSiona y ProgreSSa). Temas 2 a 5 del Bloque II. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-20",
+      "archivo": "paquetes/r4.json"
+    },
+    {
       "id": "r3",
       "nombre": "Paquete 3 · Código Deontológico",
       "descripcion": "Código Deontológico del Trabajo Social (texto de 2026, en vigor desde el 1 de enero de 2027, que deroga el de 2012). Cada respuesta indica su artículo.",
