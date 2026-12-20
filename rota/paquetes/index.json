@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r20",
+   "nombre": "Paquete 20 · Constitución: lagunas (Tribunal Constitucional, reforma y autonomías)",
+   "descripcion": "Constitución consolidada: Fuerzas Armadas y derechos y deberes complementarios, Tribunal Constitucional y reforma constitucional, y artículos 144-158 sobre Estatutos, leyes marco y financiación autonómica. Cada respuesta indica su artículo.",
+   "fecha": "2027-01-05",
+   "archivo": "paquetes/r20.json"
+  },
+  {
    "id": "r19",
    "nombre": "Paquete 19 · Carta Europea de Autonomía Local",
    "descripcion": "Carta Europea de Autonomía Local (1985), ratificada por España en 1988: concepto, alcance, control, recursos y garantías. Tema 11 del Bloque I. Cada respuesta indica su artículo.",
