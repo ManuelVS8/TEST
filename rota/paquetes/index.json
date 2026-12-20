@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r14",
+   "nombre": "Paquete 14 · Estatuto de Autonomía de Andalucía",
+   "descripcion": "Estatuto de Autonomía (LO 2/2007): disposiciones generales, derechos, deberes, principios rectores y competencias. Tema 5 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2026-12-30",
+   "archivo": "paquetes/r14.json"
+  },
+  {
    "id": "r13",
    "nombre": "Paquete 13 · Régimen local (Ley 7/1985)",
    "descripcion": "Ley 7/1985 consolidada: autonomía y competencias locales, municipio, padrón, organización municipal, ordenanzas y provincia. Temas 11, 12 y 13 del Bloque I. Cada respuesta indica su artículo.",
