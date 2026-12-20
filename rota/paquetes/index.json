@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r6",
+      "nombre": "Paquete 6 · Ley de Dependencia (Ley 39/2006)",
+      "descripcion": "Ley 39/2006: derechos y titulares, niveles de protección, prestaciones y Catálogo de servicios, valoración, reconocimiento del derecho y financiación. Temas 18, 19 y 20 del Bloque II. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-22",
+      "archivo": "paquetes/r6.json"
+    },
+    {
       "id": "r5",
       "nombre": "Paquete 5 · Decretos 100/2022 y 41/2018",
       "descripcion": "Decreto 100/2022 (programa de tratamiento a familias con menores) y Decreto 41/2018 (concierto social, arts. 1-21). Temas 30 y 38 del Bloque II. Cada respuesta indica su artículo.",
