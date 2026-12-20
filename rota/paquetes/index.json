@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r11",
+   "nombre": "Paquete 11 · Igualdad efectiva de mujeres y hombres (LO 3/2007)",
+   "descripcion": "LO 3/2007: igualdad de trato, discriminación directa e indirecta, acoso, tutela, políticas públicas, empleo y organización. Tema 16 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2026-12-27",
+   "archivo": "paquetes/r11.json"
+  },
+  {
    "id": "r10",
    "nombre": "Paquete 10 · Discapacidad en Andalucía (Ley 4/2017)",
    "descripcion": "Ley 4/2017: derechos y atención a las personas con discapacidad en Andalucía. Tema 34 del Bloque II. Cada respuesta indica su artículo.",
