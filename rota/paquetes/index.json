@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r8",
+      "nombre": "Paquete 8 · Renta Mínima de Inserción Social en Andalucía",
+      "descripcion": "Decreto-ley 3/2017 (texto original de 2017): disposiciones generales, cuantía y duración, y Plan de inclusión sociolaboral. Temas 16 y 17 del Bloque II. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-24",
+      "archivo": "paquetes/r8.json"
+    },
+    {
       "id": "r7",
       "nombre": "Paquete 7 · Ingreso mínimo vital (Ley 19/2021)",
       "descripcion": "Ley 19/2021: disposiciones generales, personas beneficiarias, requisitos, acción protectora y obligaciones. Tema 15 del Bloque II. Cada respuesta indica su artículo.",
