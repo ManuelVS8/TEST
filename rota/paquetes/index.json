@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r13",
+   "nombre": "Paquete 13 · Régimen local (Ley 7/1985)",
+   "descripcion": "Ley 7/1985 consolidada: autonomía y competencias locales, municipio, padrón, organización municipal, ordenanzas y provincia. Temas 11, 12 y 13 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2026-12-29",
+   "archivo": "paquetes/r13.json"
+  },
+  {
    "id": "r12",
    "nombre": "Paquete 12 · Prevención de riesgos laborales (Ley 31/1995)",
    "descripcion": "Ley 31/1995: objeto, definiciones, derecho a la protección, principios de la acción preventiva y obligaciones del empresario. Tema 19 del Bloque I. Cada respuesta indica su artículo.",
