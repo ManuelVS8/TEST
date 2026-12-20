@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r9",
+      "nombre": "Paquete 9 · Protección de la infancia frente a la violencia (LO 8/2021)",
+      "descripcion": "LO 8/2021: disposiciones generales, derechos de las víctimas, deber de comunicación, prevención, detección precoz y servicios sociales. Tema 27 del Bloque II. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-25",
+      "archivo": "paquetes/r9.json"
+    },
+    {
       "id": "r8",
       "nombre": "Paquete 8 · Renta Mínima de Inserción Social en Andalucía",
       "descripcion": "Decreto-ley 3/2017 (texto original de 2017): disposiciones generales, cuantía y duración, y Plan de inclusión sociolaboral. Temas 16 y 17 del Bloque II. Cada respuesta indica su artículo.",
