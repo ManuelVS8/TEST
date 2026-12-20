@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r18",
+   "nombre": "Paquete 18 · Igualdad y violencia de género en Andalucía (Leyes 12/2007 y 13/2007)",
+   "descripcion": "Leyes andaluzas consolidadas de promoción de la igualdad de género y de prevención y protección integral contra la violencia de género. Tema 17 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2027-01-03",
+   "archivo": "paquetes/r18.json"
+  },
+  {
    "id": "r17",
    "nombre": "Paquete 17 · TREBEP (RDL 5/2015)",
    "descripcion": "Estatuto Básico del Empleado Público consolidado: clases de personal, derechos y deberes, acceso, pérdida de la relación de servicio, provisión, situaciones administrativas y régimen disciplinario. Tema 15 del Bloque I. Cada respuesta indica su artículo.",
