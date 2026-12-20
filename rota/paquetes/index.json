@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r17",
+   "nombre": "Paquete 17 · TREBEP (RDL 5/2015)",
+   "descripcion": "Estatuto Básico del Empleado Público consolidado: clases de personal, derechos y deberes, acceso, pérdida de la relación de servicio, provisión, situaciones administrativas y régimen disciplinario. Tema 15 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2027-01-02",
+   "archivo": "paquetes/r17.json"
+  },
+  {
    "id": "r16",
    "nombre": "Paquete 16 · Transparencia pública de Andalucía (Ley 1/2014)",
    "descripcion": "Ley 1/2014 consolidada: principios, derechos, publicidad activa, derecho de acceso y Consejo de Transparencia y Protección de Datos. Tema 18 del Bloque I. Cada respuesta indica su artículo.",
