@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r15",
+   "nombre": "Paquete 15 · Régimen jurídico del sector público (Ley 40/2015)",
+   "descripcion": "Ley 40/2015 consolidada: principios generales y de intervención, órganos administrativos y competencia, y funcionamiento electrónico. Tema 10 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2026-12-31",
+   "archivo": "paquetes/r15.json"
+  },
+  {
    "id": "r14",
    "nombre": "Paquete 14 · Estatuto de Autonomía de Andalucía",
    "descripcion": "Estatuto de Autonomía (LO 2/2007): disposiciones generales, derechos, deberes, principios rectores y competencias. Tema 5 del Bloque I. Cada respuesta indica su artículo.",
