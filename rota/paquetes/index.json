@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r12",
+   "nombre": "Paquete 12 · Prevención de riesgos laborales (Ley 31/1995)",
+   "descripcion": "Ley 31/1995: objeto, definiciones, derecho a la protección, principios de la acción preventiva y obligaciones del empresario. Tema 19 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2026-12-28",
+   "archivo": "paquetes/r12.json"
+  },
+  {
    "id": "r11",
    "nombre": "Paquete 11 · Igualdad efectiva de mujeres y hombres (LO 3/2007)",
    "descripcion": "LO 3/2007: igualdad de trato, discriminación directa e indirecta, acoso, tutela, políticas públicas, empleo y organización. Tema 16 del Bloque I. Cada respuesta indica su artículo.",
