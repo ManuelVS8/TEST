@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r21",
+   "nombre": "Paquete 21 · Unión Europea (TUE y TFUE)",
+   "descripcion": "Tratado de la Unión Europea y Tratado de Funcionamiento (versión consolidada, DOUE 2016): valores, principios, instituciones, competencias, Unión Económica y Monetaria y actos jurídicos. Tema 14 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2027-01-06",
+   "archivo": "paquetes/r21.json"
+  },
+  {
    "id": "r20",
    "nombre": "Paquete 20 · Constitución: lagunas (Tribunal Constitucional, reforma y autonomías)",
    "descripcion": "Constitución consolidada: Fuerzas Armadas y derechos y deberes complementarios, Tribunal Constitucional y reforma constitucional, y artículos 144-158 sobre Estatutos, leyes marco y financiación autonómica. Cada respuesta indica su artículo.",
