@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r22",
+   "nombre": "Paquete 22 · Ayuntamiento de Rota: SAD, ayudas sociales y vivienda",
+   "descripcion": "Ordenanzas municipales de Rota: Servicio de Ayuda a Domicilio, ayudas de emergencia social, ayudas en materia de vivienda y ayudas económicas familiares.",
+   "fecha": "2027-01-07",
+   "archivo": "paquetes/r22.json"
+  },
+  {
    "id": "r21",
    "nombre": "Paquete 21 · Unión Europea (TUE y TFUE)",
    "descripcion": "Tratado de la Unión Europea y Tratado de Funcionamiento (versión consolidada, DOUE 2016): valores, principios, instituciones, competencias, Unión Económica y Monetaria y actos jurídicos. Tema 14 del Bloque I. Cada respuesta indica su artículo.",
