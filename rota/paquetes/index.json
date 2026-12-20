@@ -1,6 +1,13 @@
 {
  "paquetes": [
   {
+   "id": "r19",
+   "nombre": "Paquete 19 · Carta Europea de Autonomía Local",
+   "descripcion": "Carta Europea de Autonomía Local (1985), ratificada por España en 1988: concepto, alcance, control, recursos y garantías. Tema 11 del Bloque I. Cada respuesta indica su artículo.",
+   "fecha": "2027-01-04",
+   "archivo": "paquetes/r19.json"
+  },
+  {
    "id": "r18",
    "nombre": "Paquete 18 · Igualdad y violencia de género en Andalucía (Leyes 12/2007 y 13/2007)",
    "descripcion": "Leyes andaluzas consolidadas de promoción de la igualdad de género y de prevención y protección integral contra la violencia de género. Tema 17 del Bloque I. Cada respuesta indica su artículo.",
