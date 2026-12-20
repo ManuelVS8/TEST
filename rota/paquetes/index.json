@@ -1,6 +1,13 @@
 {
   "paquetes": [
     {
+      "id": "r7",
+      "nombre": "Paquete 7 · Ingreso mínimo vital (Ley 19/2021)",
+      "descripcion": "Ley 19/2021: disposiciones generales, personas beneficiarias, requisitos, acción protectora y obligaciones. Tema 15 del Bloque II. Cada respuesta indica su artículo.",
+      "fecha": "2026-12-23",
+      "archivo": "paquetes/r7.json"
+    },
+    {
       "id": "r6",
       "nombre": "Paquete 6 · Ley de Dependencia (Ley 39/2006)",
       "descripcion": "Ley 39/2006: derechos y titulares, niveles de protección, prestaciones y Catálogo de servicios, valoración, reconocimiento del derecho y financiación. Temas 18, 19 y 20 del Bloque II. Cada respuesta indica su artículo.",
